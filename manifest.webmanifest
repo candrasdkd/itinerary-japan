@@ -1,0 +1,16 @@
+{
+  "name": "Trip Jepang & Taiwan 2026",
+  "short_name": "Trip Jepang",
+  "description": "Panduan saku perjalanan Jepang & transit Taiwan 4–12 Desember 2026.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f6f4",
+  "theme_color": "#f6f6f4",
+  "icons": [
+    { "src": "./icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

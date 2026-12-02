@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trip Jepang &amp; Taiwan · 4–12 Des 2026</title>
+  <meta name="description" content="Panduan saku perjalanan Jepang & transit Taiwan 4–12 Desember 2026.">
+  <meta name="theme-color" content="#f8f9fa" id="meta-theme-color">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Trip Jepang">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke isi</a>
+
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand-block">
+          <div class="brand-title-row">
+            <h1 class="app-title">Jepang &amp; Taiwan</h1>
+            <span class="status-pill" id="trip-status">4–12 Des</span>
+          </div>
+          <p class="app-meta">4–12 Des 2026 · Base <button type="button" class="base-chip" data-zoom-kanji="新今宮駅" data-zoom-reading="Shin-Imamiya-eki" data-zoom-label="Stasiun Penginapan (Osaka)">新今宮 Shin-Imamiya</button></p>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ganti tema gelap atau terang" title="Ganti tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+
+      <nav class="desktop-tabs" aria-label="Menu utama">
+        <button class="tab-btn is-active" data-view="itinerary" type="button">Jadwal</button>
+        <button class="tab-btn" data-view="routes" type="button">Rute</button>
+        <button class="tab-btn" data-view="kanji" type="button">Kanji</button>
+        <button class="tab-btn" data-view="checklist" type="button">Siap &amp; Biaya <span class="tab-badge" data-check-count>0/7</span></button>
+        <button class="tab-btn" data-view="sos" type="button">SOS</button>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1"></main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Menu perjalanan">
+    <button class="bottom-nav-btn is-active" data-view="itinerary" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>Jadwal</span>
+    </button>
+    <button class="bottom-nav-btn" data-view="routes" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16M12 3v8M8 19l-2 3M18 22l-2-3M8 15h.01M16 15h.01"/></svg>
+      <span>Rute</span>
+    </button>
+    <button class="bottom-nav-btn" data-view="kanji" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+      <span>Kanji</span>
+    </button>
+    <button class="bottom-nav-btn" data-view="checklist" type="button">
+      <span class="nav-icon-wrap">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span class="mobile-dot" data-check-dot hidden></span>
+      </span>
+      <span>Siap</span>
+    </button>
+    <button class="bottom-nav-btn" data-view="sos" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 8v4M12 16h.01"/></svg>
+      <span>SOS</span>
+    </button>
+  </nav>
+
+  <div class="kanji-modal" id="kanji-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-kanji-text">
+    <div class="kanji-modal-backdrop" data-close-modal></div>
+    <div class="kanji-modal-sheet">
+      <div class="modal-header">
+        <span class="modal-kicker" id="modal-kanji-label">Tunjuk ke Petugas / Papan</span>
+        <button type="button" class="modal-close" data-close-modal aria-label="Tutup">✕</button>
+      </div>
+      <div class="modal-kanji-display" id="modal-kanji-text" lang="ja"></div>
+      <p class="modal-kanji-reading" id="modal-kanji-reading"></p>
+      <p class="modal-kanji-note" id="modal-kanji-note" hidden></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="modal-copy-btn">Salin Tulisan</button>
+        <a class="btn-secondary" id="modal-maps-link" href="#" target="_blank" rel="noopener noreferrer">Buka Maps ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

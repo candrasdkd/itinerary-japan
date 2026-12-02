@@ -1,0 +1,6 @@
+# Setting lokal (Claude Code, Vercel CLI)
+.claude/
+.vercel/
+
+# File sistem macOS
+.DS_Store
