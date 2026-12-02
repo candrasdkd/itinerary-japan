@@ -291,7 +291,24 @@
       ${isImportant
         ? `<p class="route-tip is-important"><strong>Penting:</strong> ${esc(tip)}</p>`
         : `<details class="route-tip-toggle"><summary>Tips</summary><p class="route-tip">${esc(tip)}</p></details>`}
+
+      <a class="maps-link" href="${esc(transitMapsUrl(route, from.main, to.main))}" target="_blank" rel="noopener noreferrer">Jadwal & peron di Google Maps ↗</a>
     </article>`;
+  }
+
+  // Petunjuk transit Google Maps (jam kereta berikutnya, nomor peron)
+  function transitMapsUrl(route, fromName, toName) {
+    const place = (name) => {
+      const base = String(name).split(/\s+/)[0];
+      return route.currency === 'TWD' ? `${base} 桃園機場捷運` : base;
+    };
+    const params = new URLSearchParams({
+      api: '1',
+      origin: place(fromName),
+      destination: place(toName),
+      travelmode: 'transit',
+    });
+    return `https://www.google.com/maps/dir/?${params}`;
   }
 
   function renderTimeline(day) {

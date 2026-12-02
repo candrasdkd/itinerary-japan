@@ -176,7 +176,7 @@ window.TRIP_DATA = {
           "area": "Nara (Day Trip)",
           "title": "Taman Rusa Nara (Nara Park)",
           "kanji": "奈良公園 (Nara Kōen) · 鹿せんべい (Shika Senbei)",
-          "details": "Naik kereta langsung JR Yamatoji Rapid Service dari Shin-Imamiya (±40 mnt). Jalan santai & beri makan ratusan rusa jinak di area taman terbuka.",
+          "details": "Naik JR 1 stasiun ke Tennoji, lalu ganti ke JR Yamatoji Rapid Service tujuan Nara (total ±45 mnt). Jalan santai & beri makan ratusan rusa jinak di area taman terbuka.",
           "hours": "Buka 24 jam · Biskuit rusa: ¥200"
         },
         {
@@ -274,7 +274,7 @@ window.TRIP_DATA = {
           "area": "Taoyuan (Dekat Bandara)",
           "title": "Gloria Outlets & Pasar Malam Zhongli",
           "kanji": "華泰名品城 (Gloria Outlets) · 中壢觀光夜市 (Zhongli Night Market)",
-          "details": "Naik Taoyuan Airport MRT (jalur biru) ke Stasiun A18 untuk jalan sore di Gloria Outlets (15:30–18:00), lalu lanjut ke A21 untuk kuliner malam di Pasar Malam Zhongli (18:30–20:30).",
+          "details": "Naik Taoyuan Airport MRT (jalur biru) ke Stasiun A18 untuk jalan sore di Gloria Outlets (15:30–18:00), lalu lanjut ke stasiun akhir A22 Laojie River untuk kuliner malam di Pasar Malam Zhongli (18:30–20:30).",
           "hours": "Outlet: 11:00 - 22:00 · Pasar: 17:00 - 00:00"
         },
         {
@@ -290,7 +290,7 @@ window.TRIP_DATA = {
         "Nankai terganggu: dari Stasiun JR Shin-Imamiya naik JR 関空快速 (Kansai Airport Rapid). Kereta ini dipisah di Hineno — naik gerbong yang bertuliskan 関西空港.",
         "Tag bagasi di KIX ternyata hanya sampai Taipei (TPE): ambil koper di Taoyuan, titipkan di 行李寄存 T2, dan check-in ulang besok pagi.",
         "Penerbangan delay: kurangi agenda Taiwan; outlet & pasar malam bisa diganti makan di food court bandara T2.",
-        "Ketinggalan MRT terakhir dari Huanbei: naik taksi ke Bandara T2 dan tunjukkan frasa 請帶我去桃園機場第二航廈 di tab SOS."
+        "Ketinggalan MRT terakhir dari Laojie River: naik taksi ke Bandara T2 dan tunjukkan frasa 請帶我去桃園機場第二航廈 di tab SOS."
       ]
     },
     {
@@ -343,30 +343,30 @@ window.TRIP_DATA = {
       "duration": "±40 mnt",
       "fare": 530,
       "currency": "JPY",
-      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Pastikan kereta bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano). Duduk saja, kereta otomatis nyambung tanpa turun."
+      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Tidak semua kereta ke utara sampai Minoh-kayano: pilih yang bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano). Kalau yang datang tujuan 千里中央 (Senri-Chūō), boleh naik lalu turun di Senri-Chūō dan tunggu kereta berikutnya ke 箕面萱野; kalau tujuan 新大阪 / 中津, tunggu kereta berikutnya."
     },
     {
       "sourceRow": 7,
       "time": "10:35",
       "date": "Senin, 7 Des · (Pagi)",
       "segment": "Stasiun Minoh-kayano → Gerbang Katsuo-ji",
-      "service": "Hankyu Bus No. 30 · (Bus Gunung Langsung)",
-      "line": "阪急バス 30系統 · (Hankyū Basu 30-keitō)",
+      "service": "Hankyu Bus 30系統 [直行] · (Bus Langsung ke Katsuo-ji)",
+      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
       "direction": "勝尾寺行き · (Katsuō-ji-yuki)",
-      "from": "箕面萱野駅 バスのりば · (Halte Bus Lt. 1)",
+      "from": "箕面萱野駅 8番のりば · (Halte Bus No. 8)",
       "to": "勝尾寺 · (Katsuō-ji)",
       "duration": "±23 mnt",
       "fare": 800,
       "currency": "JPY",
-      "tip": "Tap kartu ICOCA saat naik & turun (cara paling aman). Tetap siapkan uang tunai Yen pecahan kecil sebagai cadangan kalau saldo kurang atau pembayaran kartu tidak bisa."
+      "tip": "Naik dari halte nomor 8 (8番のりば) di depan Stasiun Minoh-kayano, cari bus 30 [直行] 勝尾寺行き. Tap kartu ICOCA saat naik & turun. Tarif ±¥800 adalah perkiraan — siapkan saldo cukup dan uang tunai Yen pecahan kecil sebagai cadangan."
     },
     {
       "sourceRow": 8,
       "time": "13:30",
       "date": "Senin, 7 Des · (Siang)",
       "segment": "Katsuo-ji → Stasiun Minoh-kayano",
-      "service": "Hankyu Bus No. 30",
-      "line": "阪急バス 30系統 · (Hankyū Basu 30-keitō)",
+      "service": "Hankyu Bus 30系統 [直行]",
+      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
       "direction": "箕面萱野駅行き · (Minoh-kayano-eki-yuki)",
       "from": "勝尾寺 · (Katsuō-ji)",
       "to": "箕面萱野駅 · (Minoh-kayano)",
@@ -418,7 +418,7 @@ window.TRIP_DATA = {
       "duration": "±18 mnt",
       "fare": 200,
       "currency": "JPY",
-      "tip": "Masuk gerbang JR (bukan Nankai). Cari peron Inner Loop (内回り) arah 天王寺・鶴橋・京橋 (Tennoji, Tsuruhashi, Kyobashi). JANGAN naik 外回り (Outer Loop) dari Shin-Imamiya karena akan memutar jauh lewat Nishikujo & Osaka. Turun di Osakajokoen langsung depan taman kastil."
+      "tip": "Masuk gerbang JR (bukan Nankai). Cari peron Inner Loop (内回り) arah 天王寺・鶴橋・京橋 (Tennoji, Tsuruhashi, Kyobashi). JANGAN naik 外回り (Outer Loop) dari Shin-Imamiya karena akan memutar jauh lewat Nishikujo & Osaka. Di peron yang sama juga berhenti 関空快速 / 紀州路快速 (tujuan 関西空港 / 和歌山) yang belok ke jalur lain setelah Tennoji — jangan naik itu; kalau terlanjur, turun di Tennoji dan pindah ke Loop Line. Turun di Osakajokoen langsung depan taman kastil."
     },
     {
       "sourceRow": 12,
@@ -452,18 +452,18 @@ window.TRIP_DATA = {
     },
     {
       "sourceRow": 14,
-      "time": "09:45",
+      "time": "09:40",
       "date": "Rabu, 9 Des · (Pagi)",
-      "segment": "Penginapan → Kota Nara (Day Trip)",
-      "service": "JR West — Yamatoji Rapid Service · (Kereta Cepat Langsung)",
-      "line": "JR大和路線・大和路快速 · (Yamatoji-sen Yamatoji Kaisoku)",
-      "direction": "奈良行き / 加茂行き · (Nara-yuki / Kamo-yuki)",
+      "segment": "Penginapan → Kota Nara (ganti kereta di Tennoji)",
+      "service": "JR Loop Line 1 stasiun + JR Yamatoji Rapid Service · (Ganti di Tennoji)",
+      "line": "JR大阪環状線 → 大和路線・大和路快速 · (Kanjō-sen → Yamatoji Kaisoku)",
+      "direction": "奈良・加茂行き · (Di Tennoji: peron 大和路線, tujuan Nara/Kamo)",
       "from": "新今宮駅 · (Shin-Imamiya)",
       "to": "JR奈良駅 · (JR Nara)",
-      "duration": "±38 mnt",
+      "duration": "±45 mnt",
       "fare": 580,
       "currency": "JPY",
-      "tip": "PENTING: Pastikan naik kereta bertuliskan 大和路快速 (Yamatoji Rapid Service) tujuan Nara/Kamo. Jangan naik kereta Local (普通) karena sering berhenti cuma sampai Oji (王寺)."
+      "tip": "PENTING: Dari Shin-Imamiya naik Loop Line / kereta apa saja 1 stasiun ke Tennoji (天王寺). Di Tennoji ikuti papan 大和路線 lalu naik 大和路快速 (Yamatoji Rapid) tujuan 奈良 / 加茂. JANGAN naik 大和路快速 dari Shin-Imamiya — kereta itu memutar dulu satu putaran Loop Line lewat Osaka sebelum ke Nara."
     },
     {
       "sourceRow": 15,
@@ -547,13 +547,13 @@ window.TRIP_DATA = {
       "segment": "Bandara Taoyuan T2 → Gloria Outlets",
       "service": "Taoyuan Airport MRT · (Commuter Train / Jalur Biru)",
       "line": "桃園機場捷運（普通車） · (Táoyuán Jīchǎng Jiéyùn)",
-      "direction": "往環北方向 · (Arah Huanbei / 南下 Southbound)",
+      "direction": "往老街溪方向 · (Arah Laojie River / 南下 Southbound)",
       "from": "機場第二航廈站 · (Airport Terminal 2 / A13)",
       "to": "高鐵桃園站 · (Taoyuan HSR / A18)",
       "duration": "±18 mnt",
       "fare": 35,
       "currency": "TWD",
-      "tip": "PENTING: Naik kereta warna BIRU (普通車 / Commuter), JANGAN naik kereta warna Ungu (直達車 / Express) karena kereta ungu tidak berhenti di A18 dan A21. Bisa tap langsung kartu Visa/Mastercard."
+      "tip": "PENTING: Naik kereta warna BIRU (普通車 / Commuter), JANGAN naik kereta warna Ungu (直達車 / Express) karena kereta ungu tidak berhenti di A18 dan A22. Bisa tap langsung kartu Visa/Mastercard."
     },
     {
       "sourceRow": 21,
@@ -562,13 +562,13 @@ window.TRIP_DATA = {
       "segment": "Gloria Outlets → Pasar Malam Zhongli",
       "service": "Taoyuan Airport MRT · (Commuter Train / Jalur Biru)",
       "line": "桃園機場捷運（普通車） · (Táoyuán Jīchǎng Jiéyùn)",
-      "direction": "往環北方向 · (Arah Huanbei / Stasiun Akhir)",
+      "direction": "往老街溪方向 · (Arah Laojie River / Stasiun Akhir)",
       "from": "高鐵桃園站 · (Taoyuan HSR / A18)",
-      "to": "環北站 · (Huanbei / A21)",
-      "duration": "±10 mnt",
+      "to": "老街溪站 · (Laojie River / A22)",
+      "duration": "±12 mnt",
       "fare": 35,
       "currency": "TWD",
-      "tip": "Turun di stasiun akhir A21 Huanbei, keluar Exit 1 lalu jalan kaki lurus ±10 menit menuju Xinming / Zhongli Night Market (中壢觀光夜市)."
+      "tip": "Turun di stasiun akhir A22 Laojie River (老街溪), lalu jalan kaki ±10 menit ke Pasar Malam Zhongli (中壢觀光夜市 / 新明夜市) di Jalan Xinming (新明路). Ikuti Google Maps dari pintu keluar stasiun."
     },
     {
       "sourceRow": 22,
@@ -578,12 +578,12 @@ window.TRIP_DATA = {
       "service": "Taoyuan Airport MRT · (Commuter Train / Jalur Biru)",
       "line": "桃園機場捷運（普通車） · (Táoyuán Jīchǎng Jiéyùn)",
       "direction": "往台北車站方向 · (Arah Taipei Main Station / 北上)",
-      "from": "環北站 · (Huanbei / A21)",
+      "from": "老街溪站 · (Laojie River / A22)",
       "to": "機場第二航廈站 · (Airport Terminal 2 / A13)",
-      "duration": "±26 mnt",
+      "duration": "±30 mnt",
       "fare": 75,
       "currency": "TWD",
-      "tip": "Kereta terakhir dari Huanbei ke bandara biasanya berangkat sekitar pukul 23:00–23:30. Pulang sekitar pukul 21:00 agar aman & sempat istirahat — malam ini tidur di aula keberangkatan T2."
+      "tip": "Naik kereta biru (普通車) arah 往台北車站 — kereta ini lewat Terminal 2 (A13). Kereta terakhir dari Laojie River ke bandara biasanya sekitar pukul 23:00 (cek papan jadwal di stasiun). Pulang sekitar pukul 21:00 agar aman & sempat istirahat — malam ini tidur di aula keberangkatan T2."
     }
   ],
   "kanji": [
@@ -634,14 +634,14 @@ window.TRIP_DATA = {
       "word": "普通 / 各駅停車",
       "reading": "Futsū / Kakueki-teisha",
       "meaning": "Kereta Lokal (Berhenti Tiap Stasiun)",
-      "usage": "Paling lambat dan kadang tidak sampai stasiun akhir jauh (seperti Nara). Hindari saat ke Nara."
+      "usage": "Paling lambat, berhenti di semua stasiun, dan sebagian tidak sampai stasiun akhir yang jauh. Ke Nara lebih baik pakai 大和路快速."
     },
     {
       "area": "Jepang (Kereta)",
       "word": "快速 / 大和路快速",
       "reading": "Kaisoku / Yamatoji Kaisoku",
       "meaning": "Kereta Cepat (Rapid Service)",
-      "usage": "Tarif sama dengan kereta biasa (tanpa biaya tambahan), tapi melewati stasiun kecil. Wajib pilih ini saat ke Nara!"
+      "usage": "Tarif sama dengan kereta biasa (tanpa biaya tambahan), tapi melewati stasiun kecil. Ke Nara: naik dari Stasiun Tennoji (peron 大和路線), bukan dari Shin-Imamiya."
     },
     {
       "area": "Jepang (Kereta)",
@@ -697,14 +697,14 @@ window.TRIP_DATA = {
       "word": "桃園機場捷運",
       "reading": "Táoyuán Jīchǎng Jiéyùn",
       "meaning": "Taoyuan Airport MRT",
-      "usage": "Kereta bandara yang menghubungkan Terminal 1 & 2 ke Gloria Outlets (A18) dan Zhongli/Huanbei (A21)."
+      "usage": "Kereta bandara yang menghubungkan Terminal 1 & 2 ke Gloria Outlets (A18) dan stasiun akhir Laojie River (A22) dekat Pasar Malam Zhongli."
     },
     {
       "area": "Taiwan (MRT)",
       "word": "普通車（藍線）",
       "reading": "Pǔtōngchē (Lánxiàn)",
       "meaning": "Kereta Komuter (Warna Biru)",
-      "usage": "Berhenti di SEMUA stasiun termasuk A18 dan A21. Wajib naik kereta biru ini saat transit!"
+      "usage": "Berhenti di SEMUA stasiun termasuk A18 dan A22. Wajib naik kereta biru ini saat transit!"
     },
     {
       "area": "Taiwan (MRT)",
@@ -718,14 +718,98 @@ window.TRIP_DATA = {
       "word": "往 〜 方向",
       "reading": "Wǎng 〜 fāngxiàng",
       "meaning": "Arah Tujuan ke ...",
-      "usage": "Misal 往環北方向 (Arah Huanbei / menjauh dari Taipei) atau 往台北車站方向 (Arah Taipei / kembali ke bandara dari A21)."
+      "usage": "Misal 往老街溪方向 (Arah Laojie River / menjauh dari Taipei) atau 往台北車站方向 (Arah Taipei / kembali ke bandara dari A22)."
     },
     {
       "area": "Taiwan (Bandara)",
       "word": "行李寄存",
       "reading": "Xínglǐ Jìcún",
       "meaning": "Penitipan Bagasi (Left Luggage)",
-      "usage": "Layanan resmi di Terminal 2 Bandara Taoyuan jika koper bagasi harus diambil saat transit 19 jam dan ingin dititip sebelum naik MRT."
+      "usage": "Layanan penitipan bagasi di Terminal 2 Bandara Taoyuan — hanya perlu kalau koper ternyata tidak diteruskan dan harus diambil saat transit."
+    },
+    {
+      "area": "Jepang (Kereta)",
+      "word": "関空快速 / 紀州路快速",
+      "reading": "Kankū Kaisoku / Kishūji Kaisoku",
+      "meaning": "Rapid ke Bandara Kansai / Wakayama",
+      "usage": "Berhenti di Shin-Imamiya & Tennoji lalu belok ke jalur Hanwa. Jangan naik kalau mau ke Osaka Castle/Tsuruhashi. Tapi ini kereta cadangan ke KIX kalau Nankai terganggu (naik gerbong bertuliskan 関西空港)."
+    },
+    {
+      "area": "Jepang (Kereta)",
+      "word": "女性専用車",
+      "reading": "Josei Senyōsha",
+      "meaning": "Gerbong Khusus Perempuan",
+      "usage": "Ditandai stiker/papan pink di peron & pintu gerbong, misalnya di Osaka Metro Midosuji pada hari kerja. Penumpang laki-laki naik gerbong lain."
+    },
+    {
+      "area": "Jepang (Kereta)",
+      "word": "優先席",
+      "reading": "Yūsenseki",
+      "meaning": "Kursi Prioritas",
+      "usage": "Untuk lansia, ibu hamil, penyandang disabilitas. Di dekat kursi ini HP sebaiknya mode senyap."
+    },
+    {
+      "area": "Jepang (Gangguan)",
+      "word": "遅延 / 運転見合わせ",
+      "reading": "Chien / Unten Miawase",
+      "meaning": "Terlambat / Operasi Dihentikan",
+      "usage": "Muncul di layar & papan stasiun saat ada gangguan. Kalau melihat 運転見合わせ, buka Rencana B hari itu di tab Jadwal."
+    },
+    {
+      "area": "Jepang (Gangguan)",
+      "word": "振替輸送",
+      "reading": "Furikae Yusō",
+      "meaning": "Jalur Pengganti",
+      "usage": "Saat kereta berhenti, perusahaan menunjuk jalur lain sebagai pengganti. Biasanya hanya untuk tiket kertas/kartu langganan — pengguna ICOCA umumnya bayar sendiri di jalur pengganti."
+    },
+    {
+      "area": "Jepang (Kereta)",
+      "word": "終電",
+      "reading": "Shūden",
+      "meaning": "Kereta Terakhir",
+      "usage": "Kereta terakhir malam itu. Kebanyakan jalur di Osaka berhenti sekitar tengah malam — cek di Google Maps sebelum jam 21:00."
+    },
+    {
+      "area": "Jepang (Bus)",
+      "word": "次、停まります",
+      "reading": "Tsugi, tomarimasu",
+      "meaning": "Berhenti di Halte Berikutnya",
+      "usage": "Tulisan yang menyala setelah tombol turun (降車ボタン) ditekan. Tekan tombol saat nama halte tujuanmu diumumkan."
+    },
+    {
+      "area": "Jepang (Bus)",
+      "word": "直行",
+      "reading": "Chokkō",
+      "meaning": "Langsung (Sedikit Berhenti)",
+      "usage": "Tertulis di bus Hankyu 30 [直行] ke Katsuo-ji: bus langsung tanpa mampir ke banyak halte kecil."
+    },
+    {
+      "area": "Jepang (Bandara)",
+      "word": "税関",
+      "reading": "Zeikan",
+      "meaning": "Bea Cukai",
+      "usage": "Tempat scan QR Visit Japan Web saat tiba (5 Des) dan konfirmasi tax refund sebelum check-in bagasi saat pulang (11 Des)."
+    },
+    {
+      "area": "Jepang (Bandara)",
+      "word": "搭乗口",
+      "reading": "Tōjōguchi",
+      "meaning": "Gate Boarding",
+      "usage": "Nomor gate tertulis di boarding pass dan layar keberangkatan (出発)."
+    },
+    {
+      "area": "Taiwan (Bandara)",
+      "word": "入境 / 出境",
+      "reading": "Rùjìng / Chūjìng",
+      "meaning": "Masuk Negara / Keluar Negara",
+      "usage": "11 Des ikuti 入境 untuk keluar bandara dengan TAC; 12 Des pagi ikuti 出境 untuk imigrasi keberangkatan."
+    },
+    {
+      "area": "Taiwan (Bandara)",
+      "word": "轉機",
+      "reading": "Zhuǎnjī",
+      "meaning": "Transit / Transfer",
+      "usage": "4 Des malam ikuti papan 轉機 — tetap di area transit, tidak lewat imigrasi Taiwan."
     }
   ],
   "budget": {
