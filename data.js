@@ -16,7 +16,7 @@ window.TRIP_DATA = {
           "area": "Jakarta → Taipei",
           "title": "Penerbangan Berangkat EVA Air BR238",
           "kanji": "桃園國際機場 (Táoyuán Guójì Jīchǎng)",
-          "details": "Tiba di CGK Terminal 3 paling lambat 11:40 (saran maskapai: 3 jam sebelum terbang). Saat check-in, minta koper langsung dikirim sampai Osaka (KIX) dan minta boarding pass BR178 sekalian. Cek tag bagasi bertuliskan KIX. Berangkat 14:40, mendarat di Taoyuan T2 pukul 21:00.",
+          "details": "Tiba di CGK Terminal 3 paling lambat 11:40 (saran maskapai: 3 jam sebelum terbang). Saat check-in, siapkan paspor + notice Visa Waiver JAVES (petugas bisa memeriksa izin masuk Jepang), minta koper langsung dikirim sampai Osaka (KIX) dan minta boarding pass BR178 sekalian. Cek tag bagasi bertuliskan KIX. Berangkat 14:40, mendarat di Taoyuan T2 pukul 21:00.",
           "hours": "Durasi terbang 5j 20m"
         },
         {
@@ -903,9 +903,9 @@ window.TRIP_DATA = {
     },
     {
       "category": "Imigrasi Jepang",
-      "title": "Visa Waiver Registration / eVisa Jepang",
+      "title": "Visa Waiver Jepang (JAVES) — Cetak Notice (per orang)",
       "when": "Sebelum berangkat",
-      "detail": "Pastikan Visa Waiver Registration (paspor elektronik) atau visa Jepang masih berlaku sampai 11 Des. Dokumen yang sama juga jadi syarat TAC Taiwan."
+      "detail": "Visa Waiver lewat JAVES bersifat digital — tidak ada stiker di paspor. Cetak Visa Exemption Registration Notice tiap orang, simpan bersama paspornya, dan simpan PDF-nya offline di HP. Pastikan masih berlaku dan memakai paspor yang sama dengan yang didaftarkan. Jangan bagikan QR di notice (unik per orang)."
     },
     {
       "category": "Belanja Jepang",
@@ -1251,6 +1251,7 @@ window.TRIP_DATA = {
           "heading": "Di Bandara Kansai (5 Des)",
           "steps": [
             "Imigrasi: scan QR code + paspor di kiosk sebelum antre ke petugas, lalu ikuti foto & sidik jari di loket.",
+            "Siapkan juga notice Visa Waiver JAVES (cetak atau PDF) kalau petugas imigrasi memintanya.",
             "Pastikan paspor dapat stempel / stiker izin masuk (landing permission) — dibutuhkan untuk tax-free & tax refund.",
             "Ambil bagasi, lalu di Bea Cukai scan QR code Bea Cukai + paspor di gerbang elektronik / kiosk."
           ]
@@ -1280,7 +1281,7 @@ window.TRIP_DATA = {
           "heading": "Siapkan dulu",
           "steps": [
             "Paspor biasa (bukan paspor dinas) yang masih berlaku minimal 6 bulan dari 11 Des 2026.",
-            "Visa Waiver Registration Jepang (atau visa Jepang) yang masih berlaku — ini dokumen syarat TAC kamu.",
+            "Visa Exemption Registration Notice (JAVES) tiap orang yang masih berlaku — berisi nomor registrasi (diawali huruf W) dan tanggal habis berlaku. Ini dokumen syarat TAC kamu.",
             "Bukti sudah masuk Jepang: stiker/stempel izin masuk (landing permission) di paspor dari imigrasi KIX 5 Des. Foto halamannya.",
             "Tiket pulang: EVA Air BR237 Taoyuan → Jakarta, 12 Des 2026, dan data masuk Taiwan: EVA Air BR177, KIX → Taoyuan, 11 Des 2026."
           ]
@@ -1291,7 +1292,7 @@ window.TRIP_DATA = {
             "Setiap orang mengajukan TAC sendiri — 2 orang berarti 2 pengajuan dengan paspor masing-masing.",
             "Buka portal resmi TAC (tombol di bawah), pilih bahasa Inggris, lalu mulai pengajuan baru.",
             "Isi data paspor persis seperti di paspor (nama, nomor, tanggal lahir, masa berlaku).",
-            "Pada jenis dokumen syarat, pilih visa/registrasi Jepang, isi nomor dan masa berlakunya. Kalau diminta bukti masuk Jepang, isi/unggah dari stiker izin masuk di paspor.",
+            "Pada jenis dokumen syarat, pilih Japan Visa Waiver Registration, lalu isi nomor registrasi (diawali W) dan tanggal habis berlaku dari notice JAVES masing-masing. Kalau diminta bukti masuk Jepang, isi/unggah dari stiker izin masuk di paspor.",
             "Isi tanggal kedatangan 11 Des 2026 dan nomor penerbangan BR177.",
             "Cek ulang, lalu kirim. Kalau ada yang salah isi, boleh mengajukan ulang. Kalau ditolak, masih ada waktu cari solusi sebelum 11 Des."
           ]
@@ -1307,7 +1308,7 @@ window.TRIP_DATA = {
         {
           "heading": "Di imigrasi Taoyuan (11 Des)",
           "steps": [
-            "Ikuti papan 入境 / Arrival, tunjukkan paspor + TAC cetak + bukti Visa Waiver Jepang + boarding pass/tiket BR237.",
+            "Ikuti papan 入境 / Arrival, tunjukkan paspor + TAC cetak + notice Visa Waiver JAVES (cetak) + boarding pass/tiket BR237.",
             "Masuk Taiwan pertama kali dengan TAC tidak wajib isi Arrival Card online."
           ]
         }
