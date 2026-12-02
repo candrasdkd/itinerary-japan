@@ -69,7 +69,7 @@ window.TRIP_DATA = {
           "area": "Penginapan Shin-Imamiya",
           "title": "Ajukan TAC Taiwan (Online)",
           "kanji": "",
-          "details": "Paspor sudah dapat stiker izin masuk Jepang, jadi sekarang ajukan TAC online untuk keluar bandara Taoyuan 11 Des. Ikuti langkah di tab Siap → Panduan. Besok/lusa cetak PDF-nya di minimarket (7-Eleven, FamilyMart, Lawson).",
+          "details": "Paspor sudah dapat stiker izin masuk Jepang, jadi sekarang ajukan TAC online untuk keluar bandara Taoyuan 11 Des — satu pengajuan untuk setiap orang. Ikuti langkah di tab Siap → Panduan. Besok/lusa cetak PDF-nya di minimarket (7-Eleven, FamilyMart, Lawson).",
           "hours": "Gratis · cetak paling lambat 9 Des"
         }
       ],
@@ -105,71 +105,6 @@ window.TRIP_DATA = {
       "label": "7 Des",
       "weekday": "Senin",
       "routeDay": "Senin, 7 Des",
-      "events": [
-        {
-          "time": "09:15 - 11:00",
-          "area": "Osaka Utara (Minoh)",
-          "title": "Perjalanan ke Katsuo-ji Temple",
-          "kanji": "勝尾寺 (Katsuō-ji) · 箕面萱野駅 (Minoh-kayano)",
-          "details": "Jalan kaki ke Stasiun Dobutsuen-mae → naik Osaka Metro Midosuji Line (jalur merah) langsung ke Minoh-kayano → sambung Hankyu Bus No. 30 langsung ke gerbang kuil.",
-          "hours": "Perjalanan ±1j 20m"
-        },
-        {
-          "time": "11:00 - 13:30",
-          "area": "Osaka Utara (Minoh)",
-          "title": "Eksplorasi Katsuo-ji Temple",
-          "kanji": "勝尾寺 (Katsuō-ji) · 勝ちダルマ (Kachi Daruma)",
-          "details": "Nikmati suasana kuil pegunungan yang tenang, kolam berkabut, ribuan boneka Daruma merah di seluruh taman, serta koleksi stamp rally kartu pos (6 titik). Area pegunungan lebih dingin dari kota Osaka, bawa jaket tebal. Begitu tiba, foto jadwal bus pulang di halte karena bus hari kerja jarang.",
-          "hours": "Buka: 08:00 - 17:00 · Tiket: ¥500"
-        },
-        {
-          "time": "14:30 - 17:30",
-          "area": "Osaka Utara (Umeda)",
-          "title": "Makan Siang & Santai di Grand Front Osaka",
-          "kanji": "グランフロント大阪 · 梅田駅 (Umeda-eki)",
-          "details": "Naik Hankyu Bus No. 30 kembali ke Minoh-kayano, lalu kereta Midosuji (jalur merah) ke Stasiun Umeda. Makan siang santai, ngopi hangat, dan jalan-jalan di mal modern sebelum pulang ke Shin-Imamiya.",
-          "hours": "Buka: 11:00 - 21:00 · Gratis masuk"
-        }
-      ],
-      "backup": [
-        "Ketinggalan bus di Katsuo-ji: minta tolong petugas kantor kuil (寺務所) memanggilkan taksi ke Stasiun Minoh-kayano. Mahal, tapi aman.",
-        "Hujan deras / kabut tebal: jalan pegunungan licin. Ganti hari ini jadi area Umeda saja (Grand Front Osaka, Umeda Sky Building).",
-        "Midosuji Line terganggu: dari Osaka/Umeda bisa naik JR Osaka Loop Line ke Shin-Imamiya."
-      ]
-    },
-    {
-      "id": "2026-12-08",
-      "label": "8 Des",
-      "weekday": "Selasa",
-      "routeDay": "Selasa, 8 Des",
-      "events": [
-        {
-          "time": "09:30 - 12:00",
-          "area": "Osaka Timur",
-          "title": "Istana Osaka & Taman Kastil",
-          "kanji": "大阪城 (Ōsaka-jō) · 大阪城公園 (Ōsaka-jō Kōen)",
-          "details": "Naik JR Osaka Loop Line langsung dari Shin-Imamiya ke Stasiun Osakajokoen (±18 mnt). Jalan santai di taman benteng luas & masuk ke menara utama kastil.",
-          "hours": "Buka: 09:00 - 17:00 (masuk terakhir 16:30) · Menara: ¥1,200"
-        },
-        {
-          "time": "13:30 - 16:30",
-          "area": "Osaka Selatan",
-          "title": "Sore Santai di Taman Tennoji (Tenshiba)",
-          "kanji": "天王寺公園 (Tennōji Kōen) · てんしば (Tenshiba)",
-          "details": "Hanya 1 stasiun JR dari Shin-Imamiya (searah pulang). Duduk santai sore dan ngopi di area ruang terbuka hijau yang dikelilingi kafe sebelum pulang istirahat lebih awal.",
-          "hours": "Buka: 07:00 - 22:00 · Gratis masuk"
-        }
-      ],
-      "backup": [
-        "Hujan: menara Kastil Osaka berisi museum (dalam ruangan). Ganti Tenshiba dengan mal Abeno Harukas / Q's Mall di depan Stasiun Tennoji.",
-        "Loop Line terganggu: dari Stasiun Morinomiya naik Osaka Metro Chuo Line ke Hommachi, lalu Midosuji Line ke Dobutsuen-mae."
-      ]
-    },
-    {
-      "id": "2026-12-09",
-      "label": "9 Des",
-      "weekday": "Rabu",
-      "routeDay": "Rabu, 9 Des",
       "events": [
         {
           "time": "10:30 - 11:30",
@@ -208,6 +143,71 @@ window.TRIP_DATA = {
         "JR Yamatoji terganggu: dari Stasiun Kintetsu-Nara naik Kintetsu Nara Line ke Osaka-Namba, lalu Midosuji Line 2 stasiun ke Dobutsuen-mae.",
         "Hujan: prioritaskan Todai-ji (dalam ruangan), persingkat Nara Park & Kasuga Taisha.",
         "Rusa bisa menggigit atau menyeruduk kalau tahu kamu bawa biskuit. Setelah biskuit habis, tunjukkan tangan kosong dan jangan simpan biskuit di tas."
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "label": "8 Des",
+      "weekday": "Selasa",
+      "routeDay": "Selasa, 8 Des",
+      "events": [
+        {
+          "time": "09:30 - 12:00",
+          "area": "Osaka Timur",
+          "title": "Istana Osaka & Taman Kastil",
+          "kanji": "大阪城 (Ōsaka-jō) · 大阪城公園 (Ōsaka-jō Kōen)",
+          "details": "Naik JR Osaka Loop Line langsung dari Shin-Imamiya ke Stasiun Osakajokoen (±18 mnt). Jalan santai di taman benteng luas & masuk ke menara utama kastil.",
+          "hours": "Buka: 09:00 - 17:00 (masuk terakhir 16:30) · Menara: ¥1,200"
+        },
+        {
+          "time": "13:30 - 16:30",
+          "area": "Osaka Selatan",
+          "title": "Sore Santai di Taman Tennoji (Tenshiba)",
+          "kanji": "天王寺公園 (Tennōji Kōen) · てんしば (Tenshiba)",
+          "details": "Hanya 1 stasiun JR dari Shin-Imamiya (searah pulang). Duduk santai sore dan ngopi di area ruang terbuka hijau yang dikelilingi kafe sebelum pulang istirahat lebih awal.",
+          "hours": "Buka: 07:00 - 22:00 · Gratis masuk"
+        }
+      ],
+      "backup": [
+        "Hujan: menara Kastil Osaka berisi museum (dalam ruangan). Ganti Tenshiba dengan mal Abeno Harukas / Q's Mall di depan Stasiun Tennoji.",
+        "Loop Line terganggu: dari Stasiun Morinomiya naik Osaka Metro Chuo Line ke Hommachi, lalu Midosuji Line ke Dobutsuen-mae."
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "label": "9 Des",
+      "weekday": "Rabu",
+      "routeDay": "Rabu, 9 Des",
+      "events": [
+        {
+          "time": "09:15 - 11:00",
+          "area": "Osaka Utara (Minoh)",
+          "title": "Perjalanan ke Katsuo-ji Temple",
+          "kanji": "勝尾寺 (Katsuō-ji) · 箕面萱野駅 (Minoh-kayano)",
+          "details": "Jalan kaki ke Stasiun Dobutsuen-mae → naik Osaka Metro Midosuji Line (jalur merah) langsung ke Minoh-kayano → sambung Hankyu Bus No. 30 langsung ke gerbang kuil.",
+          "hours": "Perjalanan ±1j 20m"
+        },
+        {
+          "time": "11:00 - 13:30",
+          "area": "Osaka Utara (Minoh)",
+          "title": "Eksplorasi Katsuo-ji Temple",
+          "kanji": "勝尾寺 (Katsuō-ji) · 勝ちダルマ (Kachi Daruma)",
+          "details": "Nikmati suasana kuil pegunungan yang tenang, kolam berkabut, ribuan boneka Daruma merah di seluruh taman, serta koleksi stamp rally kartu pos (6 titik). Area pegunungan lebih dingin dari kota Osaka, bawa jaket tebal. Begitu tiba, foto jadwal bus pulang di halte karena bus hari kerja jarang.",
+          "hours": "Buka: 08:00 - 17:00 · Tiket: ¥500"
+        },
+        {
+          "time": "14:30 - 17:30",
+          "area": "Osaka Utara (Umeda)",
+          "title": "Makan Siang & Santai di Grand Front Osaka",
+          "kanji": "グランフロント大阪 · 梅田駅 (Umeda-eki)",
+          "details": "Naik Hankyu Bus No. 30 kembali ke Minoh-kayano, lalu kereta Midosuji (jalur merah) ke Stasiun Umeda. Makan siang santai, ngopi hangat, dan jalan-jalan di mal modern sebelum pulang ke Shin-Imamiya.",
+          "hours": "Buka: 11:00 - 21:00 · Gratis masuk"
+        }
+      ],
+      "backup": [
+        "Ketinggalan bus di Katsuo-ji: minta tolong petugas kantor kuil (寺務所) memanggilkan taksi ke Stasiun Minoh-kayano. Mahal, tapi aman.",
+        "Hujan deras / kabut tebal: jalan pegunungan licin. Ganti hari ini jadi area Umeda saja (Grand Front Osaka, Umeda Sky Building).",
+        "Midosuji Line terganggu: dari Osaka/Umeda bisa naik JR Osaka Loop Line ke Shin-Imamiya."
       ]
     },
     {
@@ -331,79 +331,49 @@ window.TRIP_DATA = {
       "tip": "Jangan naik JR Haruka karena tidak berhenti di Shin-Imamiya. Pilih jalur Nankai (papan warna oranye/biru) kereta Airport Express (空港急行) cukup tap kartu ICOCA."
     },
     {
-      "sourceRow": 6,
-      "time": "09:15",
+      "sourceRow": 14,
+      "time": "09:40",
       "date": "Senin, 7 Des · (Pagi)",
-      "segment": "Penginapan → Stasiun Minoh-kayano",
-      "service": "Osaka Metro Midosuji Line · (Jalur Merah - Lurus ke Utara)",
-      "line": "大阪メトロ御堂筋線 · (Ōsaka Metoro Midōsuji-sen)",
-      "direction": "箕面萱野行き · (Minoh-kayano-yuki)",
-      "from": "動物園前駅 · (Dōbutsuen-mae / M22)",
-      "to": "箕面萱野駅 · (Minoh-kayano / M06)",
-      "duration": "±40 mnt",
-      "fare": 530,
+      "segment": "Penginapan → Kota Nara (ganti kereta di Tennoji)",
+      "service": "JR Loop Line 1 stasiun + JR Yamatoji Rapid Service · (Ganti di Tennoji)",
+      "line": "JR大阪環状線 → 大和路線・大和路快速 · (Kanjō-sen → Yamatoji Kaisoku)",
+      "direction": "奈良・加茂行き · (Di Tennoji: peron 大和路線, tujuan Nara/Kamo)",
+      "from": "新今宮駅 · (Shin-Imamiya)",
+      "to": "JR奈良駅 · (JR Nara)",
+      "duration": "±45 mnt",
+      "fare": 580,
       "currency": "JPY",
-      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Tidak semua kereta ke utara sampai Minoh-kayano: pilih yang bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano). Kalau yang datang tujuan 千里中央 (Senri-Chūō), boleh naik lalu turun di Senri-Chūō dan tunggu kereta berikutnya ke 箕面萱野; kalau tujuan 新大阪 / 中津, tunggu kereta berikutnya."
+      "tip": "PENTING: Dari Shin-Imamiya naik Loop Line / kereta apa saja 1 stasiun ke Tennoji (天王寺). Di Tennoji ikuti papan 大和路線 lalu naik 大和路快速 (Yamatoji Rapid) tujuan 奈良 / 加茂. JANGAN naik 大和路快速 dari Shin-Imamiya — kereta itu memutar dulu satu putaran Loop Line lewat Osaka sebelum ke Nara."
     },
     {
-      "sourceRow": 7,
-      "time": "10:35",
-      "date": "Senin, 7 Des · (Pagi)",
-      "segment": "Stasiun Minoh-kayano → Gerbang Katsuo-ji",
-      "service": "Hankyu Bus 30系統 [直行] · (Bus Langsung ke Katsuo-ji)",
-      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
-      "direction": "勝尾寺行き · (Katsuō-ji-yuki)",
-      "from": "箕面萱野駅 8番のりば · (Halte Bus No. 8)",
-      "to": "勝尾寺 · (Katsuō-ji)",
-      "duration": "±23 mnt",
-      "fare": 800,
+      "sourceRow": 15,
+      "time": "10:25",
+      "date": "Senin, 7 Des · (Lokal Nara)",
+      "segment": "JR Nara Station → Nara Park / Todai-ji (Opsional)",
+      "service": "Nara Kotsu City Bus · (Bus Kota Lingkar Nara)",
+      "line": "奈良交通バス（市内循環） · (Nara Kōtsū Basu)",
+      "direction": "奈良公園・東大寺方面 · (Arah Nara Kōen / Tōdai-ji)",
+      "from": "JR奈良駅 バス停 · (Halte Depan Stasiun)",
+      "to": "東大寺大仏殿・春日大社前 · (Tōdai-ji Daibutsuden)",
+      "duration": "±10 mnt",
+      "fare": 250,
       "currency": "JPY",
-      "tip": "Naik dari halte nomor 8 (8番のりば) di depan Stasiun Minoh-kayano, cari bus 30 [直行] 勝尾寺行き. Tap kartu ICOCA saat naik & turun. Tarif ±¥800 adalah perkiraan — siapkan saldo cukup dan uang tunai Yen pecahan kecil sebagai cadangan."
+      "tip": "Bisa jalan kaki lurus 20 mnt lewat jalan pertokoan Sanjo-dori, atau naik bus kota (tarif datar ¥250, tap ICOCA saat naik/turun)."
     },
     {
-      "sourceRow": 8,
-      "time": "13:30",
-      "date": "Senin, 7 Des · (Siang)",
-      "segment": "Katsuo-ji → Stasiun Minoh-kayano",
-      "service": "Hankyu Bus 30系統 [直行]",
-      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
-      "direction": "箕面萱野駅行き · (Minoh-kayano-eki-yuki)",
-      "from": "勝尾寺 · (Katsuō-ji)",
-      "to": "箕面萱野駅 · (Minoh-kayano)",
-      "duration": "±23 mnt",
-      "fare": 800,
-      "currency": "JPY",
-      "tip": "PENTING: Di hari kerja bus ke/dari Katsuo-ji jarang (bisa hanya ±1 bus per jam). Foto jadwal bus pulang di papan halte depan gerbang kuil begitu tiba, lalu atur waktu keliling kuil sesuai jadwal itu."
-    },
-    {
-      "sourceRow": 9,
-      "time": "14:00",
-      "date": "Senin, 7 Des · (Siang)",
-      "segment": "Minoh-kayano → Grand Front Osaka (Umeda)",
-      "service": "Kita-Osaka Kyuko / Osaka Metro Midosuji Line",
-      "line": "北大阪急行・御堂筋線 · (Midōsuji-sen)",
-      "direction": "なかもず行き / 天王寺行き · (Nakamozu / Tennōji-yuki)",
-      "from": "箕面萱野駅 · (Minoh-kayano / M06)",
-      "to": "梅田駅 · (Umeda / M16)",
-      "duration": "±24 mnt",
-      "fare": 480,
-      "currency": "JPY",
-      "tip": "Dari Stasiun Umeda (M16), ikuti papan petunjuk arah JR大阪駅 / グランフロント大阪 (Grand Front Osaka), jalan kaki lewat jembatan penghubung ±5 menit."
-    },
-    {
-      "sourceRow": 10,
-      "time": "17:30",
+      "sourceRow": 16,
+      "time": "16:30",
       "date": "Senin, 7 Des · (Sore)",
-      "segment": "Umeda → Penginapan Shin-Imamiya",
-      "service": "Osaka Metro Midosuji Line · (Jalur Merah - Arah Selatan)",
-      "line": "大阪メトロ御堂筋線 · (Ōsaka Metoro Midōsuji-sen)",
-      "direction": "なかもず行き / 天王寺行き · (Nakamozu / Tennōji-yuki)",
-      "from": "梅田駅 · (Umeda / M16)",
-      "to": "動物園前駅 · (Dōbutsuen-mae / M22)",
-      "duration": "±16 mnt",
-      "fare": 240,
+      "segment": "Kota Nara → Penginapan Shin-Imamiya",
+      "service": "JR West — Yamatoji Rapid Service",
+      "line": "JR大和路線・大和路快速 · (Yamatoji-sen Yamatoji Kaisoku)",
+      "direction": "JR難波行き / 大阪環状線方面 · (JR Namba / Ōsaka Loop)",
+      "from": "JR奈良駅 · (JR Nara)",
+      "to": "新今宮駅 · (Shin-Imamiya)",
+      "duration": "±38 mnt",
+      "fare": 580,
       "currency": "JPY",
-      "tip": "Turun di Stasiun Dobutsuen-mae (M22), keluar lewat pintu barat (西出口) menuju area Shin-Imamiya."
+      "tip": "Semua kereta Yamatoji Rapid Service arah Osaka pasti berhenti di Shin-Imamiya sebelum masuk ke jalur lingkar atau JR Namba."
     },
     {
       "sourceRow": 11,
@@ -451,49 +421,79 @@ window.TRIP_DATA = {
       "tip": "Hanya 1 stasiun (3 menit naik kereta), atau bisa jalan kaki santai ±12 menit melewati area Shinsekai."
     },
     {
-      "sourceRow": 14,
-      "time": "09:40",
+      "sourceRow": 6,
+      "time": "09:15",
       "date": "Rabu, 9 Des · (Pagi)",
-      "segment": "Penginapan → Kota Nara (ganti kereta di Tennoji)",
-      "service": "JR Loop Line 1 stasiun + JR Yamatoji Rapid Service · (Ganti di Tennoji)",
-      "line": "JR大阪環状線 → 大和路線・大和路快速 · (Kanjō-sen → Yamatoji Kaisoku)",
-      "direction": "奈良・加茂行き · (Di Tennoji: peron 大和路線, tujuan Nara/Kamo)",
-      "from": "新今宮駅 · (Shin-Imamiya)",
-      "to": "JR奈良駅 · (JR Nara)",
-      "duration": "±45 mnt",
-      "fare": 580,
+      "segment": "Penginapan → Stasiun Minoh-kayano",
+      "service": "Osaka Metro Midosuji Line · (Jalur Merah - Lurus ke Utara)",
+      "line": "大阪メトロ御堂筋線 · (Ōsaka Metoro Midōsuji-sen)",
+      "direction": "箕面萱野行き · (Minoh-kayano-yuki)",
+      "from": "動物園前駅 · (Dōbutsuen-mae / M22)",
+      "to": "箕面萱野駅 · (Minoh-kayano / M06)",
+      "duration": "±40 mnt",
+      "fare": 530,
       "currency": "JPY",
-      "tip": "PENTING: Dari Shin-Imamiya naik Loop Line / kereta apa saja 1 stasiun ke Tennoji (天王寺). Di Tennoji ikuti papan 大和路線 lalu naik 大和路快速 (Yamatoji Rapid) tujuan 奈良 / 加茂. JANGAN naik 大和路快速 dari Shin-Imamiya — kereta itu memutar dulu satu putaran Loop Line lewat Osaka sebelum ke Nara."
+      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Tidak semua kereta ke utara sampai Minoh-kayano: pilih yang bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano). Kalau yang datang tujuan 千里中央 (Senri-Chūō), boleh naik lalu turun di Senri-Chūō dan tunggu kereta berikutnya ke 箕面萱野; kalau tujuan 新大阪 / 中津, tunggu kereta berikutnya."
     },
     {
-      "sourceRow": 15,
-      "time": "10:25",
-      "date": "Rabu, 9 Des · (Lokal Nara)",
-      "segment": "JR Nara Station → Nara Park / Todai-ji (Opsional)",
-      "service": "Nara Kotsu City Bus · (Bus Kota Lingkar Nara)",
-      "line": "奈良交通バス（市内循環） · (Nara Kōtsū Basu)",
-      "direction": "奈良公園・東大寺方面 · (Arah Nara Kōen / Tōdai-ji)",
-      "from": "JR奈良駅 バス停 · (Halte Depan Stasiun)",
-      "to": "東大寺大仏殿・春日大社前 · (Tōdai-ji Daibutsuden)",
-      "duration": "±10 mnt",
-      "fare": 250,
+      "sourceRow": 7,
+      "time": "10:35",
+      "date": "Rabu, 9 Des · (Pagi)",
+      "segment": "Stasiun Minoh-kayano → Gerbang Katsuo-ji",
+      "service": "Hankyu Bus 30系統 [直行] · (Bus Langsung ke Katsuo-ji)",
+      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
+      "direction": "勝尾寺行き · (Katsuō-ji-yuki)",
+      "from": "箕面萱野駅 8番のりば · (Halte Bus No. 8)",
+      "to": "勝尾寺 · (Katsuō-ji)",
+      "duration": "±23 mnt",
+      "fare": 800,
       "currency": "JPY",
-      "tip": "Bisa jalan kaki lurus 20 mnt lewat jalan pertokoan Sanjo-dori, atau naik bus kota (tarif datar ¥250, tap ICOCA saat naik/turun)."
+      "tip": "Naik dari halte nomor 8 (8番のりば) di depan Stasiun Minoh-kayano, cari bus 30 [直行] 勝尾寺行き. Tap kartu ICOCA saat naik & turun. Tarif ±¥800 adalah perkiraan — siapkan saldo cukup dan uang tunai Yen pecahan kecil sebagai cadangan."
     },
     {
-      "sourceRow": 16,
-      "time": "16:30",
+      "sourceRow": 8,
+      "time": "13:30",
+      "date": "Rabu, 9 Des · (Siang)",
+      "segment": "Katsuo-ji → Stasiun Minoh-kayano",
+      "service": "Hankyu Bus 30系統 [直行]",
+      "line": "阪急バス 北摂霊園線 30系統 [直行] · (Hankyū Basu 30-keitō)",
+      "direction": "箕面萱野駅行き · (Minoh-kayano-eki-yuki)",
+      "from": "勝尾寺 · (Katsuō-ji)",
+      "to": "箕面萱野駅 · (Minoh-kayano)",
+      "duration": "±23 mnt",
+      "fare": 800,
+      "currency": "JPY",
+      "tip": "PENTING: Di hari kerja bus ke/dari Katsuo-ji jarang (bisa hanya ±1 bus per jam). Foto jadwal bus pulang di papan halte depan gerbang kuil begitu tiba, lalu atur waktu keliling kuil sesuai jadwal itu."
+    },
+    {
+      "sourceRow": 9,
+      "time": "14:00",
+      "date": "Rabu, 9 Des · (Siang)",
+      "segment": "Minoh-kayano → Grand Front Osaka (Umeda)",
+      "service": "Kita-Osaka Kyuko / Osaka Metro Midosuji Line",
+      "line": "北大阪急行・御堂筋線 · (Midōsuji-sen)",
+      "direction": "なかもず行き / 天王寺行き · (Nakamozu / Tennōji-yuki)",
+      "from": "箕面萱野駅 · (Minoh-kayano / M06)",
+      "to": "梅田駅 · (Umeda / M16)",
+      "duration": "±24 mnt",
+      "fare": 480,
+      "currency": "JPY",
+      "tip": "Dari Stasiun Umeda (M16), ikuti papan petunjuk arah JR大阪駅 / グランフロント大阪 (Grand Front Osaka), jalan kaki lewat jembatan penghubung ±5 menit."
+    },
+    {
+      "sourceRow": 10,
+      "time": "17:30",
       "date": "Rabu, 9 Des · (Sore)",
-      "segment": "Kota Nara → Penginapan Shin-Imamiya",
-      "service": "JR West — Yamatoji Rapid Service",
-      "line": "JR大和路線・大和路快速 · (Yamatoji-sen Yamatoji Kaisoku)",
-      "direction": "JR難波行き / 大阪環状線方面 · (JR Namba / Ōsaka Loop)",
-      "from": "JR奈良駅 · (JR Nara)",
-      "to": "新今宮駅 · (Shin-Imamiya)",
-      "duration": "±38 mnt",
-      "fare": 580,
+      "segment": "Umeda → Penginapan Shin-Imamiya",
+      "service": "Osaka Metro Midosuji Line · (Jalur Merah - Arah Selatan)",
+      "line": "大阪メトロ御堂筋線 · (Ōsaka Metoro Midōsuji-sen)",
+      "direction": "なかもず行き / 天王寺行き · (Nakamozu / Tennōji-yuki)",
+      "from": "梅田駅 · (Umeda / M16)",
+      "to": "動物園前駅 · (Dōbutsuen-mae / M22)",
+      "duration": "±16 mnt",
+      "fare": 240,
       "currency": "JPY",
-      "tip": "Semua kereta Yamatoji Rapid Service arah Osaka pasti berhenti di Shin-Imamiya sebelum masuk ke jalur lingkar atau JR Namba."
+      "tip": "Turun di Stasiun Dobutsuen-mae (M22), keluar lewat pintu barat (西出口) menuju area Shin-Imamiya."
     },
     {
       "sourceRow": 17,
@@ -827,9 +827,9 @@ window.TRIP_DATA = {
         "amount": 970
       },
       {
-        "label": "Senin, 7 Des — Katsuo-ji & Umeda (PP)",
+        "label": "Senin, 7 Des — Day Trip Nara (Termasuk Bus Lokal)",
         "currency": "JPY",
-        "amount": 2850
+        "amount": 1410
       },
       {
         "label": "Selasa, 8 Des — Istana Osaka & Tennoji",
@@ -837,9 +837,9 @@ window.TRIP_DATA = {
         "amount": 530
       },
       {
-        "label": "Rabu, 9 Des — Day Trip Nara (Termasuk Bus Lokal)",
+        "label": "Rabu, 9 Des — Katsuo-ji & Umeda (PP)",
         "currency": "JPY",
-        "amount": 1410
+        "amount": 2850
       },
       {
         "label": "Kamis, 10 Des — Osaka Selatan (Namba - Shinsaibashi)",
@@ -861,15 +861,15 @@ window.TRIP_DATA = {
   "checklist": [
     {
       "category": "Imigrasi Jepang",
-      "title": "Visit Japan Web (QR Imigrasi & Bea Cukai)",
+      "title": "Visit Japan Web: QR Imigrasi & Bea Cukai (per orang)",
       "when": "H-3 sebelum berangkat",
-      "detail": "Isi online di vjw.digital.go.jp (gratis) untuk QR Code imigrasi & bea cukai di Bandara Kansai, juga dipakai untuk tax refund saat pulang. Langkah lengkap ada di tab Siap → Panduan."
+      "detail": "Setiap orang isi sendiri. Isi online di vjw.digital.go.jp (gratis) untuk QR Code imigrasi & bea cukai di Bandara Kansai, juga dipakai untuk tax refund saat pulang. Langkah lengkap ada di tab Siap → Panduan."
     },
     {
       "category": "Imigrasi Taiwan",
-      "title": "Taiwan Travel Authorization Certificate (TAC)",
+      "title": "TAC Taiwan — Travel Authorization Certificate (per orang)",
       "when": "5 Des malam (setelah tiba di Jepang) · cetak ≤ 9 Des",
-      "detail": "Ajukan online setelah paspor dapat stiker izin masuk Jepang di KIX — imigrasi Taiwan bisa meminta bukti sudah masuk Jepang. Gratis, lalu cetak di minimarket Jepang. Dipakai untuk keluar bandara Taoyuan 11 Des. Langkah lengkap ada di tab Siap → Panduan."
+      "detail": "Setiap orang ajukan & cetak sendiri. Ajukan online setelah paspor dapat stiker izin masuk Jepang di KIX — imigrasi Taiwan bisa meminta bukti sudah masuk Jepang. Gratis, lalu cetak di minimarket Jepang. Dipakai untuk keluar bandara Taoyuan 11 Des. Langkah lengkap ada di tab Siap → Panduan."
     },
     {
       "category": "Imigrasi Taiwan",
@@ -879,9 +879,9 @@ window.TRIP_DATA = {
     },
     {
       "category": "Kartu Transport",
-      "title": "Kartu ICOCA (Fisik atau Apple Wallet)",
+      "title": "Kartu ICOCA (1 Kartu per Orang)",
       "when": "Setiba di Bandara KIX",
-      "detail": "Beli kartu ICOCA di mesin tiket Nankai/JR Bandara Kansai (deposit ¥500 + saldo awal ¥1,500–¥2,000), atau tambahkan langsung di Apple Wallet iPhone. Catatan: top up ICOCA di Wallet pakai kartu Visa luar negeri sering gagal — pakai Mastercard/Amex, atau isi tunai di mesin stasiun (tombol チャージ)."
+      "detail": "Satu kartu hanya untuk satu orang — 2 orang butuh 2 kartu (atau masing-masing di Apple Wallet iPhone sendiri). Beli kartu ICOCA di mesin tiket Nankai/JR Bandara Kansai (deposit ¥500 + saldo awal ¥1,500–¥2,000), atau tambahkan langsung di Apple Wallet iPhone. Catatan: top up ICOCA di Wallet pakai kartu Visa luar negeri sering gagal — pakai Mastercard/Amex, atau isi tunai di mesin stasiun (tombol チャージ)."
     },
     {
       "category": "Pembayaran",
@@ -957,9 +957,9 @@ window.TRIP_DATA = {
     },
     {
       "category": "Keamanan",
-      "title": "Isi Kartu Penginapan di Tab SOS + Pasang App di Home Screen",
+      "title": "Pasang App & Isi Kartu Penginapan di Semua HP",
       "when": "Sebelum berangkat",
-      "detail": "Buka web ini di HP, pasang ke Home Screen (Safari: Share → Add to Home Screen), lalu isi nama & alamat penginapan, nomor booking, dan asuransi dari app Home Screen itu (datanya terpisah dari Safari)."
+      "detail": "Lakukan di HP setiap orang: buka web ini, pasang ke Home Screen (Safari: Share → Add to Home Screen), lalu isi nama & alamat penginapan, nomor booking, dan asuransi dari app Home Screen itu (datanya terpisah dari Safari). Kalau terpisah atau salah satu HP mati, yang lain tetap punya alamat & nomor darurat."
     },
     {
       "category": "Perlengkapan",
@@ -1221,7 +1221,7 @@ window.TRIP_DATA = {
           "steps": [
             "Buka Visit Japan Web (tombol di bawah) di browser HP, ganti bahasa ke English.",
             "Daftar akun baru pakai e-mail + password, lalu masukkan kode verifikasi yang dikirim ke e-mail.",
-            "Teman perjalanan juga butuh QR sendiri — paling gampang masing-masing bikin akun di HP sendiri."
+            "Setiap orang butuh QR sendiri — masing-masing bikin akun & isi data di HP sendiri (2 orang = 2 akun, 2 QR)."
           ]
         },
         {
@@ -1288,6 +1288,7 @@ window.TRIP_DATA = {
         {
           "heading": "Isi formulir (5 Des malam di penginapan)",
           "steps": [
+            "Setiap orang mengajukan TAC sendiri — 2 orang berarti 2 pengajuan dengan paspor masing-masing.",
             "Buka portal resmi TAC (tombol di bawah), pilih bahasa Inggris, lalu mulai pengajuan baru.",
             "Isi data paspor persis seperti di paspor (nama, nomor, tanggal lahir, masa berlaku).",
             "Pada jenis dokumen syarat, pilih visa/registrasi Jepang, isi nomor dan masa berlakunya. Kalau diminta bukti masuk Jepang, isi/unggah dari stiker izin masuk di paspor.",
@@ -1300,7 +1301,7 @@ window.TRIP_DATA = {
           "steps": [
             "Simpan PDF TAC di HP.",
             "Cetak di minimarket Jepang (7-Eleven, FamilyMart, Lawson) lewat mesin fotokopi/print — kirim PDF dari HP pakai aplikasi print minimarket, atau minta tolong resepsionis penginapan.",
-            "Simpan TAC cetak bersama paspor. TAC berlaku 90 hari."
+            "Simpan TAC cetak setiap orang bersama paspornya masing-masing. TAC berlaku 90 hari."
           ]
         },
         {
