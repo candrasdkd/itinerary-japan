@@ -1,6 +1,7 @@
 window.TRIP_DATA = {
   "title": "Perjalanan Jepang 2026",
   "period": "4–12 Desember 2026",
+  "updated": "3 Des 2026 (rev 7)",
   "base": "Shin-Imamiya, Osaka",
   "baseKanji": "新今宮",
   "source": "Itinerary_Jepang_Taiwan_Kanji_Guide_2026.xlsx",
@@ -12,11 +13,27 @@ window.TRIP_DATA = {
       "routeDay": "Jumat, 4 Des",
       "events": [
         {
+          "time": "Pagi",
+          "area": "Rumah → Bandara CGK",
+          "title": "Cek Terakhir Sebelum Berangkat",
+          "kanji": "",
+          "details": "Cek per orang sebelum keluar rumah: paspor, e-ticket EVA Air, akun JAVES bisa dibuka di HP (e-mail + password) plus cetakan notice-nya, screenshot QR Visit Japan Web (imigrasi & bea cukai), kartu debit/kredit, dan uang Yen. Powerbank wajib di tas kabin — maks 2 per orang, kapasitas tertulis jelas, dilarang masuk koper bagasi. Cairan di tas kabin maks 100 ml per botol. Jangan bawa makanan berdaging (rendang, abon, dendeng, sosis) atau buah segar karena dilarang masuk Jepang. Buka app ini sekali saat online di kedua HP dan pastikan Kartu Penginapan di tab SOS sudah terisi.",
+          "hours": "Tiba di CGK T3 paling lambat 11:40"
+        },
+        {
+          "time": "11:40 - 14:10",
+          "area": "Bandara CGK Terminal 3",
+          "title": "Check-in, Imigrasi & Boarding di CGK",
+          "kanji": "",
+          "details": "Check-in di konter EVA Air: siapkan paspor dan buka notice Visa Waiver JAVES langsung dari situsnya di HP (petugas bisa memeriksa izin masuk Jepang; cetakan hanya cadangan). Minta koper langsung dikirim sampai Osaka (KIX) dan minta boarding pass BR178 sekalian. Cek tag bagasi bertuliskan KIX dan simpan struk tag-nya. Lanjut imigrasi dan pemeriksaan keamanan, lalu tunggu di gate.",
+          "hours": "Boarding BR238 ±14:00 · cek gate di layar"
+        },
+        {
           "time": "14:40 - 21:00",
           "area": "Jakarta → Taipei",
           "title": "Penerbangan Berangkat EVA Air BR238",
           "kanji": "桃園國際機場 (Táoyuán Guójì Jīchǎng)",
-          "details": "Tiba di CGK Terminal 3 paling lambat 11:40 (saran maskapai: 3 jam sebelum terbang). Saat check-in, siapkan paspor + notice Visa Waiver JAVES (petugas bisa memeriksa izin masuk Jepang), minta koper langsung dikirim sampai Osaka (KIX) dan minta boarding pass BR178 sekalian. Cek tag bagasi bertuliskan KIX. Berangkat 14:40, mendarat di Taoyuan T2 pukul 21:00.",
+          "details": "Berangkat 14:40 dari CGK Terminal 3, mendarat di Taoyuan Terminal 2 pukul 21:00 waktu Taiwan (WIB+1; Jepang WIB+2 — jam di HP ikut menyesuaikan begitu dapat sinyal). Selama penerbangan powerbank tidak boleh dipakai atau di-charge, dan simpan di bawah kursi, bukan di kabin atas.",
           "hours": "Durasi terbang 5j 20m"
         },
         {
@@ -24,8 +41,8 @@ window.TRIP_DATA = {
           "area": "Taoyuan (Bandara T2)",
           "title": "Transit Malam di Area Transit T2",
           "kanji": "轉機 (Zhuǎnjī) · 轉機櫃檯 (Zhuǎnjī Guìtái)",
-          "details": "Koper sudah langsung ke Osaka, jadi tidak perlu imigrasi Taiwan. Setelah turun pesawat ikuti papan 轉機 / Transfer, lewati pemeriksaan keamanan transfer, lalu tunggu di area transit T2 sampai boarding BR178 pukul 06:30. Kalau belum punya boarding pass BR178, ambil di konter transfer EVA Air (轉機櫃檯). Bawa jaket & bantal leher karena AC bandara dingin.",
-          "hours": "Boarding BR178 ±06:00 · cek gate di layar"
+          "details": "Koper sudah langsung ke Osaka, jadi tidak perlu imigrasi Taiwan. Setelah turun pesawat ikuti papan 轉機 / Transfer, lewati pemeriksaan keamanan transfer, lalu tunggu di area transit T2. BR178 berangkat 06:30 dan boarding mulai ±05:50 — pasang alarm 05:00 dan sudah di gate pukul 05:45. Kalau belum punya boarding pass BR178, ambil di konter transfer EVA Air (轉機櫃檯). Bawa jaket & bantal leher karena AC bandara dingin.",
+          "hours": "Boarding BR178 ±05:50 · cek gate di layar"
         }
       ],
       "backup": [
@@ -45,8 +62,16 @@ window.TRIP_DATA = {
           "area": "Taipei → Osaka",
           "title": "Penerbangan Lanjutan EVA Air BR178",
           "kanji": "関西国際空港 (Kansai Kokusai Kūkō)",
-          "details": "Terbang dari TPE Terminal 2 (06:30), mendarat di Bandara Kansai KIX Terminal 1 (09:55). Proses imigrasi (pastikan paspor dapat stempel masuk — dibutuhkan untuk tax-free), ambil bagasi, beli/isi kartu ICOCA, lalu naik kereta Nankai ke Shin-Imamiya (tiba ±12:00).",
+          "details": "Terbang dari TPE Terminal 2 (06:30), mendarat di Bandara Kansai KIX Terminal 1 pukul 09:55 waktu Jepang (WIB+2). Sebelum turun, nyalakan eSIM / sambungkan Wi-Fi bandara supaya QR Visit Japan Web dan notice JAVES bisa dibuka.",
           "hours": "Durasi terbang 2j 25m"
+        },
+        {
+          "time": "09:55 - 11:00",
+          "area": "Bandara Kansai (KIX T1)",
+          "title": "Imigrasi, Bagasi & Kartu ICOCA di KIX",
+          "kanji": "入国審査 (Nyūkoku Shinsa) · 税関 (Zeikan)",
+          "details": "Urutannya: (1) Imigrasi — tunjukkan QR Visit Japan Web + paspor, dan buka notice Visa Waiver JAVES langsung dari situsnya di HP kalau diminta. Pastikan paspor dapat stiker izin masuk (dibutuhkan untuk tax-free & TAC Taiwan). (2) Ambil koper. (3) Bea cukai — scan QR bea cukai + paspor. (4) Naik ke lantai 2 dan menyeberang ke gedung stasiun: beli / isi kartu ICOCA (1 kartu per orang), lalu masuk gerbang Nankai.",
+          "hours": "Lalu Nankai 空港急行 ke Shin-Imamiya"
         },
         {
           "time": "12:00 - 12:30",
@@ -111,7 +136,7 @@ window.TRIP_DATA = {
           "area": "Nara (Day Trip)",
           "title": "Taman Rusa Nara (Nara Park)",
           "kanji": "奈良公園 (Nara Kōen) · 鹿せんべい (Shika Senbei)",
-          "details": "Naik JR 1 stasiun ke Tennoji, lalu ganti ke JR Yamatoji Rapid Service tujuan Nara (total ±45 mnt). Jalan santai & beri makan ratusan rusa jinak di area taman terbuka.",
+          "details": "Naik kereta langsung JR Yamatoji Rapid Service (大和路快速) dari Shin-Imamiya peron 2, ±38 mnt tanpa ganti kereta. Jalan santai & beri makan ratusan rusa jinak di area taman terbuka.",
           "hours": "Buka 24 jam · Biskuit rusa: ¥200"
         },
         {
@@ -120,7 +145,7 @@ window.TRIP_DATA = {
           "title": "Kuil Todai-ji (Patung Buddha Raksasa)",
           "kanji": "東大寺 (Tōdai-ji) · 大仏殿 (Daibutsuden)",
           "details": "Terletak di sisi utara Nara Park. Melihat aula kayu bersejarah raksasa yang menaungi patung Buddha perunggu besar, lalu makan siang di sekitar taman.",
-          "hours": "Buka (Nov–Mar): 08:00 - 17:00 · Tiket: ¥800"
+          "hours": "Buka (Nov–Mar): 08:00 - 17:00 · Tiket: ¥800 (tunai)"
         },
         {
           "time": "14:30 - 15:45",
@@ -128,7 +153,7 @@ window.TRIP_DATA = {
           "title": "Kuil Kasugataisha Shrine",
           "kanji": "春日大社 (Kasuga Taisha)",
           "details": "Menyusuri jalur hutan rindang dengan ribuan lampion batu dan perunggu khas Nara kuno. Sekitar pukul 16:30 kembali ke JR Nara Station untuk pulang ke Osaka.",
-          "hours": "Tutup: 17:00 · Area luar gratis / Dalam ¥500"
+          "hours": "Tutup: 17:00 · Area luar gratis / Dalam ¥700 (s/d 16:00)"
         },
         {
           "time": "18:00 - 20:00",
@@ -157,7 +182,7 @@ window.TRIP_DATA = {
           "title": "Istana Osaka & Taman Kastil",
           "kanji": "大阪城 (Ōsaka-jō) · 大阪城公園 (Ōsaka-jō Kōen)",
           "details": "Naik JR Osaka Loop Line langsung dari Shin-Imamiya ke Stasiun Osakajokoen (±18 mnt). Jalan santai di taman benteng luas & masuk ke menara utama kastil.",
-          "hours": "Buka: 09:00 - 17:00 (masuk terakhir 16:30) · Menara: ¥1,200"
+          "hours": "Buka: 09:00 - 18:00 (masuk terakhir 17:30) · Menara: ¥1,200"
         },
         {
           "time": "13:30 - 16:30",
@@ -184,15 +209,15 @@ window.TRIP_DATA = {
           "area": "Osaka Utara (Minoh)",
           "title": "Perjalanan ke Katsuo-ji Temple",
           "kanji": "勝尾寺 (Katsuō-ji) · 箕面萱野駅 (Minoh-kayano)",
-          "details": "Jalan kaki ke Stasiun Dobutsuen-mae → naik Osaka Metro Midosuji Line (jalur merah) langsung ke Minoh-kayano → sambung Hankyu Bus No. 30 langsung ke gerbang kuil.",
-          "hours": "Perjalanan ±1j 20m"
+          "details": "Jalan kaki ke Stasiun Dobutsuen-mae → naik Osaka Metro Midosuji Line (jalur merah) langsung ke Minoh-kayano → sambung Hankyu Bus No. 30 pukul 10:30 dari halte 8 langsung ke gerbang kuil. Bus ini TIDAK menerima uang tunai: tap ICOCA (saldo min. ¥1,600 per orang untuk PP, tidak bisa top up di bus).",
+          "hours": "Perjalanan ±1j 40m (termasuk tunggu bus)"
         },
         {
-          "time": "11:00 - 13:30",
+          "time": "11:00 - 13:15",
           "area": "Osaka Utara (Minoh)",
           "title": "Eksplorasi Katsuo-ji Temple",
           "kanji": "勝尾寺 (Katsuō-ji) · 勝ちダルマ (Kachi Daruma)",
-          "details": "Nikmati suasana kuil pegunungan yang tenang, kolam berkabut, ribuan boneka Daruma merah di seluruh taman, serta koleksi stamp rally kartu pos (6 titik). Area pegunungan lebih dingin dari kota Osaka, bawa jaket tebal. Begitu tiba, foto jadwal bus pulang di halte karena bus hari kerja jarang.",
+          "details": "Nikmati suasana kuil pegunungan yang tenang, kolam berkabut, ribuan boneka Daruma merah di seluruh taman, serta koleksi stamp rally kartu pos (6 titik). Area pegunungan lebih dingin dari kota Osaka, bawa jaket tebal. Bus pulang berangkat tiap 30 menit (menit :20 dan :50, terakhir 17:05) — begitu tiba tetap foto jadwal di halte.",
           "hours": "Buka: 08:00 - 17:00 · Tiket: ¥500"
         },
         {
@@ -200,12 +225,13 @@ window.TRIP_DATA = {
           "area": "Osaka Utara (Umeda)",
           "title": "Makan Siang & Santai di Grand Front Osaka",
           "kanji": "グランフロント大阪 · 梅田駅 (Umeda-eki)",
-          "details": "Naik Hankyu Bus No. 30 kembali ke Minoh-kayano, lalu kereta Midosuji (jalur merah) ke Stasiun Umeda. Makan siang santai, ngopi hangat, dan jalan-jalan di mal modern sebelum pulang ke Shin-Imamiya.",
+          "details": "Naik Hankyu Bus No. 30 pukul 13:20 kembali ke Minoh-kayano, lalu kereta Midosuji (jalur merah) ke Stasiun Umeda. Makan siang santai, ngopi hangat, dan jalan-jalan di mal modern sebelum pulang ke Shin-Imamiya.",
           "hours": "Buka: 11:00 - 21:00 · Gratis masuk"
         }
       ],
       "backup": [
-        "Ketinggalan bus di Katsuo-ji: minta tolong petugas kantor kuil (寺務所) memanggilkan taksi ke Stasiun Minoh-kayano. Mahal, tapi aman.",
+        "Ketinggalan bus terakhir dari Katsuo-ji (17:05): minta tolong petugas kantor kuil (寺務所) memanggilkan taksi ke Stasiun Minoh-kayano. Mahal, tapi aman.",
+        "Saldo ICOCA kurang untuk bus: beli tiket khusus (専用乗車券) pakai kartu kredit ke petugas di halte 8 Minoh-kayano; di Katsuo-ji tiket dijual di toko suvenir kuil (tunai/kartu).",
         "Hujan deras / kabut tebal: jalan pegunungan licin. Ganti hari ini jadi area Umeda saja (Grand Front Osaka, Umeda Sky Building).",
         "Midosuji Line terganggu: dari Osaka/Umeda bisa naik JR Osaka Loop Line ke Shin-Imamiya."
       ]
@@ -237,14 +263,14 @@ window.TRIP_DATA = {
           "area": "Osaka Selatan",
           "title": "Shinsaibashi-Suji & Dotonbori + Packing",
           "kanji": "心斎橋筋商店街 (Shinsaibashi) · 道頓堀 (Dōtonbori)",
-          "details": "Belanja oleh-oleh di lorong beratap Shinsaibashi dulu (15:00–17:00), lalu turun ke Dotonbori untuk foto di jembatan Glico setelah matahari terbenam (±16:50) saat neon sudah menyala (17:00–19:30). Pukul 20:00 pulang packing. Barang tax-free JANGAN dimasukkan ke koper bagasi — taruh di tas kabin karena wajib ditunjukkan ke bea cukai KIX besok.",
+          "details": "Belanja oleh-oleh di lorong beratap Shinsaibashi dulu (15:00–17:00), lalu turun ke Dotonbori untuk foto di jembatan Glico setelah matahari terbenam (±16:50) saat neon sudah menyala (17:00–19:30). Pukul 20:00 pulang packing. Barang tax-free JANGAN dibuka atau dipakai, dan taruh di tempat yang gampang dikeluarkan (jangan dikubur di dasar koper): besok harus bisa ditunjukkan ke bea cukai KIX sebelum koper di-check-in.",
           "hours": "Toko umumnya tutup ±20:00–21:00"
         }
       ],
       "backup": [
         "Hujan: Kuromon & Shinsaibashi-Suji beratap. Pindah tempat lewat jalan bawah tanah Namba Walk.",
-        "Belanja kebanyakan: pastikan barang tax-free muat di tas kabin, karena harus bisa ditunjukkan di bea cukai KIX besok.",
-        "Pasang alarm 06:00 (berangkat ke KIX paling lambat 07:00) dan siapkan paspor + e-ticket di tas kabin sebelum tidur."
+        "Belanja kebanyakan: timbang koper (maks 23 kg). Cairan tax-free di atas 100 ml (skincare, minuman) nanti masuk koper bagasi SETELAH konfirmasi bea cukai di KIX — sisakan ruang di koper.",
+        "Pasang alarm 05:45, keluar penginapan ±06:35 untuk kereta Nankai 06:52 (paling lambat 07:12). Siapkan paspor + e-ticket di tas kabin sebelum tidur."
       ]
     },
     {
@@ -258,7 +284,7 @@ window.TRIP_DATA = {
           "area": "Osaka → Taipei",
           "title": "Penerbangan Pulang EVA Air BR177",
           "kanji": "関西国際空港 → 桃園機場 · (KIX T1 → TPE T2)",
-          "details": "Berangkat dari Shin-Imamiya paling lambat pukul 07:00 naik Nankai Airport Express ke KIX (±45 mnt) supaya tiba ±3 jam sebelum terbang. SEBELUM check-in bagasi, selesaikan tax refund dulu (kiosk dekat area bea cukai 税関 atau Visit Japan Web — lihat tab Siap → Panduan). Saat check-in, minta koper langsung sampai Jakarta (CGK) dan boarding pass BR237 sekalian; cek tag bagasi bertuliskan CGK. Terbang 10:55, mendarat di Taoyuan T2 pukul 13:10.",
+          "details": "Naik Nankai 空港急行 pukul 06:52 dari Shin-Imamiya (paling lambat 07:12) — tiba di KIX ±07:39, sekitar 3 jam sebelum terbang. SEBELUM check-in bagasi, selesaikan tax refund dulu (kiosk di lobi check-in lantai 4 Terminal 1 atau Visit Japan Web — lihat tab Siap → Panduan); setelah layar hijau, cairan di atas 100 ml masukkan ke koper. Saat check-in, minta koper langsung sampai Jakarta (CGK) dan boarding pass BR237 sekalian; cek tag bagasi bertuliskan CGK. Terbang 10:55, mendarat di Taoyuan T2 pukul 13:10.",
           "hours": "Durasi terbang 3j 15m"
         },
         {
@@ -266,7 +292,7 @@ window.TRIP_DATA = {
           "area": "Taoyuan (Bandara T2)",
           "title": "Keluar Bandara: Imigrasi Taiwan dengan TAC",
           "kanji": "入境 (Rùjìng) · 入境審查 (Rùjìng Shěnchá)",
-          "details": "Koper sudah langsung ke Jakarta, jadi cukup bawa tas kabin. Ikuti papan 入境 / Arrival (bukan 轉機 / Transfer) ke imigrasi Taiwan: tunjukkan paspor + TAC cetak + boarding pass BR237. Setelah keluar, turun ke stasiun Airport MRT A13 di T2.",
+          "details": "Koper sudah langsung ke Jakarta, jadi cukup bawa tas kabin. Ikuti papan 入境 / Arrival (bukan 轉機 / Transfer) ke imigrasi Taiwan: tunjukkan paspor + TAC cetak + boarding pass BR237. JANGAN bawa produk daging ke Taiwan (dendeng, sosis, abon, camilan atau mi instan berisi potongan daging) — dendanya mulai NT$10.000 dan bisa ditolak masuk; kalau ragu, buang di tempat sampah karantina sebelum pemeriksaan. Setelah keluar, turun ke stasiun Airport MRT A13 di T2.",
           "hours": "Lalu naik Airport MRT dari A13"
         },
         {
@@ -275,20 +301,21 @@ window.TRIP_DATA = {
           "title": "Gloria Outlets & Pasar Malam Zhongli",
           "kanji": "華泰名品城 (Gloria Outlets) · 中壢觀光夜市 (Zhongli Night Market)",
           "details": "Naik Taoyuan Airport MRT (jalur biru) ke Stasiun A18 untuk jalan sore di Gloria Outlets (15:30–18:00), lalu lanjut ke stasiun akhir A22 Laojie River untuk kuliner malam di Pasar Malam Zhongli (18:30–20:30).",
-          "hours": "Outlet: 11:00 - 22:00 · Pasar: 17:00 - 00:00"
+          "hours": "Outlet: 11:00 - 21:00 (Jumat) · Pasar: 17:00 - 00:00"
         },
         {
           "time": "21:00 - 06:30",
           "area": "Taoyuan (Bandara T2)",
           "title": "Bermalam di Bandara Taoyuan Terminal 2",
           "kanji": "桃園機場第二航廈 (Táoyuán Jīchǎng Dì-èr Hángshà) · 出境大廳 (Chūjìng Dàtīng)",
-          "details": "Kembali dari Zhongli dengan Airport MRT (biru) sekitar pukul 21:00 ke A13, lalu bermalam di aula keberangkatan umum T2 (出境大廳, area sebelum imigrasi). Bawa jaket & bantal leher karena AC bandara dingin, isi daya HP, dan simpan paspor + barang berharga di tas yang dipeluk. Pagi harinya langsung ke imigrasi keberangkatan dengan boarding pass BR237.",
+          "details": "Kembali dari Zhongli dengan Airport MRT (biru) sekitar pukul 21:00 ke A13, lalu bermalam di aula keberangkatan umum T2 (出境大廳, area sebelum imigrasi). Bawa jaket & bantal leher karena AC bandara dingin, isi daya HP, dan simpan paspor + barang berharga di tas yang dipeluk. Pagi harinya langsung ke imigrasi keberangkatan dengan boarding pass BR237. Sambil menunggu, isi deklarasi All Indonesia untuk kedatangan di CGK besok (tiap orang) dan screenshot QR-nya.",
           "hours": "Malam di area umum bandara"
         }
       ],
       "backup": [
+        "TAC ditolak / belum jadi: jangan ikut papan 入境. Tetap di area transit T2 (ikuti 轉機) sampai BR237 besok pagi — agenda outlet & pasar malam batal.",
         "Nankai terganggu: dari Stasiun JR Shin-Imamiya naik JR 関空快速 (Kansai Airport Rapid). Kereta ini dipisah di Hineno — naik gerbong yang bertuliskan 関西空港.",
-        "Tag bagasi di KIX ternyata hanya sampai Taipei (TPE): ambil koper di Taoyuan, titipkan di 行李寄存 T2, dan check-in ulang besok pagi.",
+        "Tag bagasi di KIX ternyata hanya sampai Taipei (TPE): ambil koper di Taoyuan, titipkan di 行李寄存 T2 (aula kedatangan lantai 1, buka 24 jam), dan check-in ulang besok pagi.",
         "Penerbangan delay: kurangi agenda Taiwan; outlet & pasar malam bisa diganti makan di food court bandara T2.",
         "Ketinggalan MRT terakhir dari Laojie River: naik taksi ke Bandara T2 dan tunjukkan frasa 請帶我去桃園機場第二航廈 di tab SOS."
       ]
@@ -304,7 +331,7 @@ window.TRIP_DATA = {
           "area": "Taipei → Jakarta",
           "title": "Penerbangan Pulang EVA Air BR237",
           "kanji": "桃園機場 T2 → 蘇加諾-哈達機場 T3 · (TPE → CGK)",
-          "details": "Koper sudah langsung ke Jakarta. Kalau boarding pass BR237 sudah dicetak di KIX, langsung ke imigrasi keberangkatan (出境) pukul 06:30–07:00; kalau belum, ambil dulu di konter EVA Air T2. Terbang pukul 09:00 dan mendarat di Jakarta Soekarno-Hatta Terminal 3 pukul 13:25 — ambil koper di sana.",
+          "details": "Koper sudah langsung ke Jakarta. Kalau boarding pass BR237 sudah dicetak di KIX, langsung ke imigrasi keberangkatan (出境) pukul 06:30–07:00; kalau belum, ambil dulu di konter EVA Air T2. Terbang pukul 09:00 dan mendarat di Jakarta Soekarno-Hatta Terminal 3 pukul 13:25 — ambil koper di sana. Sebelum mendarat siapkan QR All Indonesia (deklarasi imigrasi, bea cukai & kesehatan) untuk ditunjukkan di CGK.",
           "hours": "Durasi terbang 5j 25m"
         }
       ],
@@ -328,22 +355,22 @@ window.TRIP_DATA = {
       "duration": "±45 mnt",
       "fare": 970,
       "currency": "JPY",
-      "tip": "Jangan naik JR Haruka karena tidak berhenti di Shin-Imamiya. Pilih jalur Nankai (papan warna oranye/biru) kereta Airport Express (空港急行) cukup tap kartu ICOCA."
+      "tip": "Di gedung stasiun bandara ada dua gerbang bersebelahan: Nankai (南海, papan oranye/merah) dan JR (papan biru). Masuk gerbang Nankai, naik 空港急行 (Airport Express) arah 難波 — cukup tap kartu ICOCA. Jangan naik ラピート (Rapi:t) kecuali beli tiket kursi tambahan, dan jangan naik JR Haruka karena tidak berhenti di Shin-Imamiya."
     },
     {
       "sourceRow": 14,
       "time": "09:40",
       "date": "Senin, 7 Des · (Pagi)",
-      "segment": "Penginapan → Kota Nara (ganti kereta di Tennoji)",
-      "service": "JR Loop Line 1 stasiun + JR Yamatoji Rapid Service · (Ganti di Tennoji)",
-      "line": "JR大阪環状線 → 大和路線・大和路快速 · (Kanjō-sen → Yamatoji Kaisoku)",
-      "direction": "奈良・加茂行き · (Di Tennoji: peron 大和路線, tujuan Nara/Kamo)",
+      "segment": "Penginapan → Kota Nara (kereta langsung)",
+      "service": "JR West — Yamatoji Rapid Service · (Kereta Langsung, Tanpa Ganti)",
+      "line": "JR大和路線・大和路快速 · (Yamatoji-sen Yamatoji Kaisoku)",
+      "direction": "奈良行き / 加茂行き · (Nara-yuki / Kamo-yuki)",
       "from": "新今宮駅 · (Shin-Imamiya)",
       "to": "JR奈良駅 · (JR Nara)",
-      "duration": "±45 mnt",
+      "duration": "±38 mnt",
       "fare": 580,
       "currency": "JPY",
-      "tip": "PENTING: Dari Shin-Imamiya naik Loop Line / kereta apa saja 1 stasiun ke Tennoji (天王寺). Di Tennoji ikuti papan 大和路線 lalu naik 大和路快速 (Yamatoji Rapid) tujuan 奈良 / 加茂. JANGAN naik 大和路快速 dari Shin-Imamiya — kereta itu memutar dulu satu putaran Loop Line lewat Osaka sebelum ke Nara."
+      "tip": "PENTING: Di Stasiun JR Shin-Imamiya naik dari peron 2 (2番のりば, papan 大和路線 王寺・奈良方面). Pilih 大和路快速 (Yamatoji Rapid) tujuan 奈良 atau 加茂 — langsung ke Nara ±38 mnt tanpa ganti kereta, berangkat tiap 15 menit (sekitar menit :12, :27, :42, :57). JANGAN naik 大和路快速 di peron seberang arah 西九条・大阪 (外回り) — itu kereta dari Nara yang memutar Loop Line dan berakhir di Tennoji. Kereta 普通 (lokal) lebih lambat dan sebagian hanya sampai 王寺."
     },
     {
       "sourceRow": 15,
@@ -388,7 +415,7 @@ window.TRIP_DATA = {
       "duration": "±18 mnt",
       "fare": 200,
       "currency": "JPY",
-      "tip": "Masuk gerbang JR (bukan Nankai). Cari peron Inner Loop (内回り) arah 天王寺・鶴橋・京橋 (Tennoji, Tsuruhashi, Kyobashi). JANGAN naik 外回り (Outer Loop) dari Shin-Imamiya karena akan memutar jauh lewat Nishikujo & Osaka. Di peron yang sama juga berhenti 関空快速 / 紀州路快速 (tujuan 関西空港 / 和歌山) yang belok ke jalur lain setelah Tennoji — jangan naik itu; kalau terlanjur, turun di Tennoji dan pindah ke Loop Line. Turun di Osakajokoen langsung depan taman kastil."
+      "tip": "Masuk gerbang JR (bukan Nankai). Cari peron Inner Loop (内回り) arah 天王寺・鶴橋・京橋 (Tennoji, Tsuruhashi, Kyobashi). JANGAN naik 外回り (Outer Loop) dari Shin-Imamiya karena akan memutar jauh lewat Nishikujo & Osaka. Di sisi yang sama juga lewat 関空快速 / 紀州路快速 (tujuan 関西空港 / 和歌山) dan 大和路快速 (tujuan 奈良 / 加茂) yang belok ke jalur lain setelah Tennoji — jangan naik itu; kalau terlanjur, turun di Tennoji dan pindah ke Loop Line. Turun di Osakajokoen langsung depan taman kastil."
     },
     {
       "sourceRow": 12,
@@ -433,11 +460,11 @@ window.TRIP_DATA = {
       "duration": "±40 mnt",
       "fare": 530,
       "currency": "JPY",
-      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Tidak semua kereta ke utara sampai Minoh-kayano: pilih yang bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano). Kalau yang datang tujuan 千里中央 (Senri-Chūō), boleh naik lalu turun di Senri-Chūō dan tunggu kereta berikutnya ke 箕面萱野; kalau tujuan 新大阪 / 中津, tunggu kereta berikutnya."
+      "tip": "Jalan kaki 3-5 mnt ke Stasiun Dobutsuen-mae (M22). Tidak semua kereta ke utara sampai Minoh-kayano: pilih yang bertuliskan tujuan akhir 箕面萱野 (Minoh-kayano), lewat tiap ±8 menit. Kalau yang datang tujuan 新大阪 / 中津 / 江坂, tunggu kereta berikutnya. Sebelum naik, pastikan saldo ICOCA cukup untuk bus Katsuo-ji (¥800 sekali jalan) — isi di mesin stasiun."
     },
     {
       "sourceRow": 7,
-      "time": "10:35",
+      "time": "10:30",
       "date": "Rabu, 9 Des · (Pagi)",
       "segment": "Stasiun Minoh-kayano → Gerbang Katsuo-ji",
       "service": "Hankyu Bus 30系統 [直行] · (Bus Langsung ke Katsuo-ji)",
@@ -445,14 +472,14 @@ window.TRIP_DATA = {
       "direction": "勝尾寺行き · (Katsuō-ji-yuki)",
       "from": "箕面萱野駅 8番のりば · (Halte Bus No. 8)",
       "to": "勝尾寺 · (Katsuō-ji)",
-      "duration": "±23 mnt",
+      "duration": "±22 mnt",
       "fare": 800,
       "currency": "JPY",
-      "tip": "Naik dari halte nomor 8 (8番のりば) di depan Stasiun Minoh-kayano, cari bus 30 [直行] 勝尾寺行き. Tap kartu ICOCA saat naik & turun. Tarif ±¥800 adalah perkiraan — siapkan saldo cukup dan uang tunai Yen pecahan kecil sebagai cadangan."
+      "tip": "PENTING: Naik dari halte nomor 8 (8番のりば) di depan Stasiun Minoh-kayano, cari bus 30 [直行] 勝尾寺行き. Hari kerja bus berangkat tiap 30 menit dari 09:00 sampai 15:00 (terakhir). Bus TIDAK menerima uang tunai: tap kartu ICOCA saat naik & turun (¥800, tidak bisa top up di bus), atau beli tiket khusus (専用乗車券) pakai kartu kredit ke petugas di halte 8."
     },
     {
       "sourceRow": 8,
-      "time": "13:30",
+      "time": "13:20",
       "date": "Rabu, 9 Des · (Siang)",
       "segment": "Katsuo-ji → Stasiun Minoh-kayano",
       "service": "Hankyu Bus 30系統 [直行]",
@@ -460,10 +487,10 @@ window.TRIP_DATA = {
       "direction": "箕面萱野駅行き · (Minoh-kayano-eki-yuki)",
       "from": "勝尾寺 · (Katsuō-ji)",
       "to": "箕面萱野駅 · (Minoh-kayano)",
-      "duration": "±23 mnt",
+      "duration": "±22 mnt",
       "fare": 800,
       "currency": "JPY",
-      "tip": "PENTING: Di hari kerja bus ke/dari Katsuo-ji jarang (bisa hanya ±1 bus per jam). Foto jadwal bus pulang di papan halte depan gerbang kuil begitu tiba, lalu atur waktu keliling kuil sesuai jadwal itu."
+      "tip": "PENTING: Bus pulang hari kerja berangkat tiap 30 menit: 11:20, 11:50, 12:20, 12:50, 13:20, 13:50 … terakhir 17:05. Target naik 13:20 (cadangan 13:50). Foto jadwal di papan halte depan gerbang kuil begitu tiba untuk memastikan. Bayar pakai ICOCA (tunai tidak diterima); tiket khusus bisa dibeli di toko suvenir kuil."
     },
     {
       "sourceRow": 9,
@@ -502,7 +529,7 @@ window.TRIP_DATA = {
       "segment": "Penginapan → Namba Yasaka Jinja",
       "service": "Osaka Metro Midosuji Line · (Atau Jalan Kaki ±18 mnt)",
       "line": "大阪メトロ御堂筋線 · (Ōsaka Metoro Midōsuji-sen)",
-      "direction": "千里中央 / 箕面萱野行き · (Arah Umeda / Minoh-kayano)",
+      "direction": "箕面萱野・新大阪方面 · (Arah Namba / Umeda — semua kereta ke utara)",
       "from": "動物園前駅 · (Dōbutsuen-mae / M22)",
       "to": "なんば駅 · (Namba / M20)",
       "duration": "±3 mnt",
@@ -527,7 +554,7 @@ window.TRIP_DATA = {
     },
     {
       "sourceRow": 19,
-      "time": "07:00",
+      "time": "06:52",
       "date": "Jumat, 11 Des · (Pagi)",
       "segment": "Penginapan Shin-Imamiya → Bandara Kansai (KIX)",
       "service": "Nankai Electric Railway · (Nankai Airport Express)",
@@ -538,7 +565,7 @@ window.TRIP_DATA = {
       "duration": "±45 mnt",
       "fare": 970,
       "currency": "JPY",
-      "tip": "PENTING: Berangkat paling lambat 07:00. Cek papan peron Nankai! Pastikan kereta bertuliskan 関西空港行き (Kansai Airport). Jangan salah naik kereta arah Wakayama (和歌山市行き) yang berangkat dari peron bersebelahan. Tiba di KIX, selesaikan tax refund (kiosk dekat area bea cukai 税関 / Visit Japan Web) SEBELUM check-in bagasi."
+      "tip": "PENTING: Target kereta 空港急行 pukul 06:52 dari peron Nankai (tiba KIX ±07:39); paling lambat 07:12 (tiba ±07:56). Cek papan peron! Pastikan kereta bertuliskan 関西空港行き (Kansai Airport). Jangan salah naik kereta 急行 arah Wakayama (和歌山市行き) — yang berangkat ±06:40 dan ±07:04 itu ke Wakayama. Jadwal bisa berubah, cek Google Maps malam sebelumnya. Tiba di KIX, selesaikan tax refund (kiosk di lobi check-in lantai 4 / Visit Japan Web) SEBELUM check-in bagasi."
     },
     {
       "sourceRow": 20,
@@ -566,7 +593,7 @@ window.TRIP_DATA = {
       "from": "高鐵桃園站 · (Taoyuan HSR / A18)",
       "to": "老街溪站 · (Laojie River / A22)",
       "duration": "±12 mnt",
-      "fare": 35,
+      "fare": 30,
       "currency": "TWD",
       "tip": "Turun di stasiun akhir A22 Laojie River (老街溪), lalu jalan kaki ±10 menit ke Pasar Malam Zhongli (中壢觀光夜市 / 新明夜市) di Jalan Xinming (新明路). Ikuti Google Maps dari pintu keluar stasiun."
     },
@@ -581,9 +608,9 @@ window.TRIP_DATA = {
       "from": "老街溪站 · (Laojie River / A22)",
       "to": "機場第二航廈站 · (Airport Terminal 2 / A13)",
       "duration": "±30 mnt",
-      "fare": 75,
+      "fare": 65,
       "currency": "TWD",
-      "tip": "Naik kereta biru (普通車) arah 往台北車站 — kereta ini lewat Terminal 2 (A13). Kereta terakhir dari Laojie River ke bandara biasanya sekitar pukul 23:00 (cek papan jadwal di stasiun). Pulang sekitar pukul 21:00 agar aman & sempat istirahat — malam ini tidur di aula keberangkatan T2."
+      "tip": "Naik kereta biru (普通車) arah 往台北車站 — kereta ini lewat Terminal 2 (A13). Kereta terakhir dari Laojie River: 23:03 (tujuan Taipei), lalu masih ada kereta khusus sampai bandara pukul 23:20, 23:35, dan 23:50 (cek papan jadwal di stasiun). Pulang sekitar pukul 21:00 agar aman & sempat istirahat — malam ini tidur di aula keberangkatan T2."
     }
   ],
   "kanji": [
@@ -641,7 +668,7 @@ window.TRIP_DATA = {
       "word": "快速 / 大和路快速",
       "reading": "Kaisoku / Yamatoji Kaisoku",
       "meaning": "Kereta Cepat (Rapid Service)",
-      "usage": "Tarif sama dengan kereta biasa (tanpa biaya tambahan), tapi melewati stasiun kecil. Ke Nara: naik dari Stasiun Tennoji (peron 大和路線), bukan dari Shin-Imamiya."
+      "usage": "Tarif sama dengan kereta biasa (tanpa biaya tambahan), tapi melewati stasiun kecil. Ke Nara: naik 大和路快速 tujuan 奈良 / 加茂 langsung dari Shin-Imamiya peron 2."
     },
     {
       "area": "Jepang (Kereta)",
@@ -854,7 +881,7 @@ window.TRIP_DATA = {
       {
         "label": "Jumat, 11 Des — Transit Taiwan (Airport MRT PP)",
         "currency": "TWD",
-        "amount": 145
+        "amount": 130
       }
     ]
   },
@@ -887,7 +914,7 @@ window.TRIP_DATA = {
       "category": "Pembayaran",
       "title": "Kartu Debit/Kredit Contactless + Uang Tunai Yen",
       "when": "Sebelum berangkat",
-      "detail": "Siapkan kartu Visa/Mastercard contactless (untuk bus Katsuo-ji & Airport MRT Taiwan) serta uang tunai Yen pecahan kecil (¥1,000 & koin ¥100) untuk jajan pasar/kuil."
+      "detail": "Siapkan kartu Visa/Mastercard contactless (Airport MRT Taiwan & belanja) serta uang tunai Yen pecahan kecil (¥1,000 & koin ¥100) untuk jajan pasar/kuil — tiket Todai-ji hanya bisa tunai. Catatan: bus Katsuo-ji (9 Des) TIDAK menerima tunai; pakai ICOCA dengan saldo min. ¥1,600 per orang untuk pulang-pergi."
     },
     {
       "category": "Belanja Jepang",
@@ -903,15 +930,15 @@ window.TRIP_DATA = {
     },
     {
       "category": "Imigrasi Jepang",
-      "title": "Visa Waiver Jepang (JAVES) — Cetak Notice (per orang)",
+      "title": "Visa Waiver Jepang (JAVES) — Siap Dibuka di HP + Cetakan (per orang)",
       "when": "Sebelum berangkat",
-      "detail": "Visa Waiver lewat JAVES bersifat digital — tidak ada stiker di paspor. Cetak Visa Exemption Registration Notice tiap orang, simpan bersama paspornya, dan simpan PDF-nya offline di HP. Pastikan masih berlaku dan memakai paspor yang sama dengan yang didaftarkan. Jangan bagikan QR di notice (unik per orang)."
+      "detail": "Visa Waiver lewat JAVES bersifat digital — tidak ada stiker di paspor. Saat check-in maskapai dan di imigrasi Jepang, notice diminta ditunjukkan langsung dari situs JAVES di HP (login; ada penghitung waktu berjalan), dan screenshot / cetakan bisa ditolak. Jadi tiap orang: pastikan bisa login (e-mail + password), HP terisi daya, dan internet aktif saat mendarat di KIX (eSIM atau Wi-Fi bandara). Tetap bawa cetakan notice sebagai cadangan dan untuk TAC Taiwan. Pastikan masih berlaku dan memakai paspor yang sama dengan yang didaftarkan. Jangan bagikan QR di notice (unik per orang)."
     },
     {
       "category": "Belanja Jepang",
       "title": "Refund Tax-Free di Bea Cukai KIX (Sistem Baru)",
       "when": "10–11 Des (packing & di bandara)",
-      "detail": "Barang tax-free di tas kabin. Di KIX, SEBELUM check-in bagasi: konfirmasi lewat kiosk tax refund atau Visit Japan Web, lalu refund diproses. Langkah lengkap ada di tab Siap → Panduan."
+      "detail": "Barang tax-free jangan dibuka/dipakai dan harus gampang dikeluarkan. Di KIX, SEBELUM check-in bagasi: konfirmasi lewat kiosk tax refund (lobi check-in lantai 4 Terminal 1) atau Visit Japan Web. Setelah layar hijau / selesai diperiksa, cairan di atas 100 ml masuk koper bagasi. Langkah lengkap ada di tab Siap → Panduan."
     },
     {
       "category": "Imigrasi Taiwan",
@@ -965,7 +992,25 @@ window.TRIP_DATA = {
       "category": "Perlengkapan",
       "title": "Batas Bagasi EVA Air (Per Orang)",
       "when": "Saat packing & sebelum pulang",
-      "detail": "Bagasi: 1 koper maks 23 kg (panjang+lebar+tinggi maks 158 cm). Kabin: 1 tas maks 7 kg (56×36×23 cm) + 1 personal item maks 40×30×10 cm di bawah kursi. Timbang koper setelah belanja oleh-oleh."
+      "detail": "Bagasi: maks 23 kg per koper (panjang+lebar+tinggi maks 158 cm); jumlah koper gratis tergantung jenis tiket (1 atau 2) — cek e-ticket. Kabin: 1 tas maks 7 kg (56×36×23 cm) + 1 personal item maks 40×30×10 cm di bawah kursi. Timbang koper setelah belanja oleh-oleh."
+    },
+    {
+      "category": "Perlengkapan",
+      "title": "Powerbank: Wajib di Tas Kabin (Maks 2 per Orang)",
+      "when": "Saat packing",
+      "detail": "Powerbank & baterai cadangan dilarang masuk koper bagasi. Maks 2 per orang, sampai 100 Wh (±27.000 mAh) dan kapasitasnya harus tertulis jelas di badan powerbank. Di pesawat tidak boleh dipakai atau di-charge, dan simpan di bawah kursi / kantong kursi, bukan di kabin atas. Isi penuh HP sebelum boarding."
+    },
+    {
+      "category": "Keamanan",
+      "title": "Jangan Bawa Produk Daging & Buah Segar",
+      "when": "Saat packing (berangkat & pulang)",
+      "detail": "Jepang dan Taiwan melarang produk daging dari luar negeri (rendang, abon, dendeng, sosis, camilan/mi instan berisi potongan daging) dan sebagian besar buah segar. Di Taiwan (masuk 11 Des dari Jepang) dendanya mulai NT$10.000 dan bisa ditolak masuk. Oleh-oleh berdaging dari Jepang jangan ditaruh di tas kabin yang dibawa keluar bandara Taoyuan."
+    },
+    {
+      "category": "Imigrasi Indonesia",
+      "title": "All Indonesia — Deklarasi Kedatangan di CGK (per orang)",
+      "when": "9–12 Des (maks 3 hari sebelum tiba)",
+      "detail": "Wajib untuk WNI juga: isi di allindonesia.imigrasi.go.id atau aplikasi All Indonesia (gratis), menggantikan e-CD bea cukai & SATUSEHAT Health Pass. Paling enak diisi saat bermalam di Taoyuan 11 Des, lalu screenshot QR-nya untuk ditunjukkan di CGK. Kalau beli HP di luar negeri, daftarkan IMEI ke Bea Cukai saat tiba."
     }
   ],
   "emergency": [
@@ -998,6 +1043,13 @@ window.TRIP_DATA = {
       "note": "Jam kerja. Nakanoshima Intes Bldg 22F, 6-2-40 Nakanoshima, Kita-ku. Paspor hilang → urus SPLP di sini."
     },
     {
+      "group": "Jepang",
+      "label": "KJRI Osaka — Hotline Darurat WNI",
+      "number": "+81-80-3113-1003",
+      "tel": "+818031131003",
+      "note": "Telepon / WhatsApp di luar jam kerja (sumber: Safe Travel Kemlu). Kalau tidak tersambung, pakai Hotline Kemlu di bawah."
+    },
+    {
       "group": "Taiwan",
       "label": "Polisi",
       "number": "110",
@@ -1014,16 +1066,16 @@ window.TRIP_DATA = {
     {
       "group": "Taiwan",
       "label": "Hotline Orang Asing (NIA)",
-      "number": "0800-024-111",
-      "tel": "0800024111",
-      "note": "Gratis, 24 jam, bahasa Inggris. Bantuan umum untuk turis."
+      "number": "1990",
+      "tel": "1990",
+      "note": "Gratis, 24 jam, bahasa Inggris. Bantuan umum untuk turis (nomor lama 0800-024-111 sudah tidak dipakai)."
     },
     {
       "group": "Taiwan",
       "label": "KDEI Taipei (Perwakilan Indonesia)",
       "number": "+886-901-132-000",
       "tel": "+886901132000",
-      "note": "Nomor siaga WNI yang diumumkan KDEI (2024). Cek ulang di akun resmi KDEI sebelum berangkat."
+      "note": "Nomor siaga WNI yang diumumkan KDEI. Cadangan: +886-987-587-000."
     },
     {
       "group": "Indonesia",
@@ -1209,7 +1261,7 @@ window.TRIP_DATA = {
       "id": "vjw",
       "title": "Visit Japan Web (QR Imigrasi & Bea Cukai)",
       "tag": "Jepang",
-      "when": "Isi sekarang · paling lambat 6 jam sebelum mendarat 5 Des",
+      "when": "Isi sekarang, sebelum berangkat 4 Des",
       "summary": "Formulir online gratis dari pemerintah Jepang. Hasilnya QR code yang di-scan di Bandara Kansai supaya imigrasi & bea cukai lebih cepat. Dipakai lagi untuk tax refund saat pulang.",
       "link": {
         "label": "Buka Visit Japan Web (resmi)",
@@ -1244,6 +1296,7 @@ window.TRIP_DATA = {
           "heading": "Sebelum terbang (4 Des)",
           "steps": [
             "Screenshot QR code Imigrasi dan QR code Bea Cukai — supaya tetap bisa dibuka tanpa internet di KIX.",
+            "Pastikan bisa login ke JAVES di HP (e-mail + password) — notice-nya ditunjukkan langsung dari situs saat check-in di CGK dan di imigrasi KIX.",
             "Taruh paspor di tas kabin yang gampang diambil."
           ]
         },
@@ -1251,7 +1304,7 @@ window.TRIP_DATA = {
           "heading": "Di Bandara Kansai (5 Des)",
           "steps": [
             "Imigrasi: scan QR code + paspor di kiosk sebelum antre ke petugas, lalu ikuti foto & sidik jari di loket.",
-            "Siapkan juga notice Visa Waiver JAVES (cetak atau PDF) kalau petugas imigrasi memintanya.",
+            "Buka juga notice Visa Waiver JAVES langsung dari situsnya di HP kalau petugas imigrasi memintanya (screenshot / cetakan bisa ditolak; cetakan hanya cadangan).",
             "Pastikan paspor dapat stempel / stiker izin masuk (landing permission) — dibutuhkan untuk tax-free & tax refund.",
             "Ambil bagasi, lalu di Bea Cukai scan QR code Bea Cukai + paspor di gerbang elektronik / kiosk."
           ]
@@ -1292,7 +1345,7 @@ window.TRIP_DATA = {
             "Setiap orang mengajukan TAC sendiri — 2 orang berarti 2 pengajuan dengan paspor masing-masing.",
             "Buka portal resmi TAC (tombol di bawah), pilih bahasa Inggris, lalu mulai pengajuan baru.",
             "Isi data paspor persis seperti di paspor (nama, nomor, tanggal lahir, masa berlaku).",
-            "Pada jenis dokumen syarat, pilih Japan Visa Waiver Registration, lalu isi nomor registrasi (diawali W) dan tanggal habis berlaku dari notice JAVES masing-masing. Kalau diminta bukti masuk Jepang, isi/unggah dari stiker izin masuk di paspor.",
+            "Pada jenis dokumen syarat, pilih opsi visa Jepang / Japan Visa Waiver Registration (nama opsinya bisa sedikit berbeda), lalu isi nomor registrasi (diawali W) dan tanggal habis berlaku dari notice JAVES masing-masing. Imigrasi Taiwan mensyaratkan catatan sudah masuk Jepang — isi/unggah dari stiker izin masuk di paspor kalau diminta.",
             "Isi tanggal kedatangan 11 Des 2026 dan nomor penerbangan BR177.",
             "Cek ulang, lalu kirim. Kalau ada yang salah isi, boleh mengajukan ulang. Kalau ditolak, masih ada waktu cari solusi sebelum 11 Des."
           ]
@@ -1309,11 +1362,12 @@ window.TRIP_DATA = {
           "heading": "Di imigrasi Taoyuan (11 Des)",
           "steps": [
             "Ikuti papan 入境 / Arrival, tunjukkan paspor + TAC cetak + notice Visa Waiver JAVES (cetak) + boarding pass/tiket BR237.",
-            "Masuk Taiwan pertama kali dengan TAC tidak wajib isi Arrival Card online."
+            "Masuk Taiwan pertama kali dengan TAC tidak wajib isi Arrival Card online.",
+            "Jangan bawa produk daging di tas kabin (dendeng, sosis, abon, camilan berisi daging) — dilarang masuk Taiwan dan dendanya besar."
           ]
         }
       ],
-      "warning": "Jangan tunda sampai 10 Des. Tanpa TAC yang sah kamu tidak bisa keluar bandara Taoyuan dan harus menunggu 19 jam di area transit."
+      "warning": "Jangan tunda sampai 10 Des. Tanpa TAC yang sah kamu tidak bisa keluar bandara Taoyuan dan harus menunggu ±20 jam di area transit."
     },
     {
       "id": "tax-refund",
@@ -1332,29 +1386,30 @@ window.TRIP_DATA = {
             "Belanja di toko berlogo Tax-Free / 免税, minimal ¥5,000 (sebelum pajak) di toko yang sama pada hari yang sama.",
             "Tunjukkan paspor fisik asli di kasir (foto paspor tidak diterima).",
             "Bayar harga penuh termasuk pajak 10%.",
-            "Tanya ke kasir: refund nanti masuk ke mana (biasanya kartu yang dipakai bayar) dan apakah bisa tunai. Simpan struknya."
+            "Cara refund ditentukan toko saat kamu belanja (kartu kredit, transfer, aplikasi, atau tunai di bandara — tidak semua toko bisa tunai). Tanya kasir dan simpan struknya."
           ]
         },
         {
           "heading": "Packing (10 Des malam)",
           "steps": [
-            "Taruh semua barang tax-free di tas kabin atau tas yang gampang dibuka — JANGAN di koper bagasi. Ingat batas tas kabin EVA: 7 kg + 1 personal item per orang.",
-            "Barang tax-free harus dibawa keluar Jepang; yang sudah habis dipakai/dimakan tidak bisa di-refund.",
+            "Barang tax-free harus bisa ditunjukkan ke bea cukai SEBELUM koper di-check-in: taruh di tas terpisah atau di bagian atas koper yang gampang dibuka. Aturan resminya tidak mewajibkan tas kabin.",
+            "Cairan di atas 100 ml (skincare, minuman, saus) tidak lolos pemeriksaan kabin — masukkan ke koper bagasi SETELAH konfirmasi bea cukai selesai. Ingat batas tas kabin EVA: 7 kg + 1 personal item per orang.",
+            "Semua barang di struk harus masih utuh dan belum dipakai/dimakan — satu barang saja kurang, refund untuk seluruh struk itu bisa batal.",
             "Siapkan paspor yang sama dengan yang dipakai saat belanja."
           ]
         },
         {
           "heading": "Di Bandara KIX (11 Des) — SEBELUM check-in bagasi",
           "steps": [
-            "Konfirmasi bea cukai dengan salah satu cara: (a) scan paspor di kiosk tax refund dekat area pemeriksaan bea cukai Terminal 1, atau (b) pakai Visit Japan Web di HP di area Wi-Fi khusus — kiosk sering antre, jadi cara (b) lebih cepat.",
+            "Konfirmasi bea cukai dengan salah satu cara: (a) scan paspor di kiosk tax refund di lobi check-in lantai 4 Terminal 1 (dekat konter B dan E/F), atau (b) pakai Visit Japan Web di HP lewat Wi-Fi khusus di area itu — kiosk sering antre, jadi cara (b) lebih cepat.",
             "Layar HIJAU: lanjut, tidak perlu pemeriksaan.",
-            "Layar MERAH: datangi petugas bea cukai dan tunjukkan barangnya.",
+            "Layar MERAH: datangi area pemeriksaan bea cukai dan tunjukkan barangnya.",
             "Setelah dikonfirmasi, refund diproses sesuai cara toko (umumnya kembali ke kartu; tunai hanya dalam Yen kalau tersedia).",
-            "Baru setelah itu check-in bagasi di konter EVA Air, lalu security & imigrasi."
+            "Baru setelah itu masukkan cairan di atas 100 ml ke koper, check-in bagasi di konter EVA Air, lalu security & imigrasi."
           ]
         }
       ],
-      "warning": "Sisakan waktu ekstra di KIX. Berangkat dari Shin-Imamiya paling lambat 07:00 supaya tiba ±3 jam sebelum terbang 10:55."
+      "warning": "Sisakan waktu ekstra di KIX. Naik Nankai 06:52 dari Shin-Imamiya (paling lambat 07:12) supaya tiba ±3 jam sebelum terbang 10:55."
     }
   ]
 };

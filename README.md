@@ -18,6 +18,6 @@ Untuk deploy lewat Vercel CLI, jalankan `vercel` dari folder ini. Untuk Git inte
 
 ## Offline & tab SOS
 
-`sw.js` menyimpan semua file app di HP setelah dibuka sekali saat online, jadi app tetap bisa dibuka tanpa internet. Versi terbaru diambil di belakang layar dan baru tampil saat app dibuka berikutnya. Tab **SOS** berisi nomor darurat, frasa darurat, dan Kartu Penginapan yang diisi sendiri (tersimpan per browser). Di iPhone, pasang dulu ke Home Screen lalu isi Kartu Penginapan dari app Home Screen, karena datanya terpisah dari Safari.
+`sw.js` menyimpan semua file app di HP setelah dibuka sekali saat online, jadi app tetap bisa dibuka tanpa internet. Versi terbaru diambil di belakang layar; kalau isinya berubah, muncul tombol "Versi baru tersedia" untuk memuat ulang. Versi data yang sedang tampil tertulis di bagian bawah tiap halaman (`updated` di `data.js`). Checklist tersimpan berdasarkan urutan, jadi item baru selalu ditambahkan di akhir daftar. Tab **SOS** berisi nomor darurat, frasa darurat, dan Kartu Penginapan yang diisi sendiri (tersimpan per browser). Di iPhone, pasang dulu ke Home Screen lalu isi Kartu Penginapan dari app Home Screen, karena datanya terpisah dari Safari.
 
 Jam buka, tarif, dan kurs disalin dari workbook dan dapat berubah. Checklist serta pengaturan budget tersimpan per browser dan tidak tersinkron antar perangkat.

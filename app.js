@@ -275,7 +275,7 @@
     if (/penerbangan|eva air|\bbr\d{3}\b/i.test(t)) {
       return { kind: 'flight', icon: '✈️', label: 'Penerbangan' };
     }
-    if (/transit|imigrasi|titip koper|ajukan tac|bermalam di bandara/i.test(t)) {
+    if (/transit|imigrasi|titip koper|ajukan tac|bermalam di bandara|cek terakhir|check-in/i.test(t)) {
       return { kind: 'logistics', icon: '🛂', label: 'Transit & Info Penting' };
     }
     if (/kuliner|makan|pasar|shinsaibashi|dotonbori|outlets/i.test(t)) {
@@ -354,7 +354,21 @@
     return match ? Number(match[1]) * 60 + Number(match[2]) : -1;
   }
 
-  function renderEventCard(event) {
+  // Agenda yang melewati tengah malam (mis. 21:00 - 06:30) ikut tampil di hari berikutnya
+  function overnightEnd(time) {
+    const m = /(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/.exec(String(time || ''));
+    if (!m) return '';
+    const start = Number(m[1]) * 60 + Number(m[2]);
+    const end = Number(m[3]) * 60 + Number(m[4]);
+    return end < start ? `${m[3].padStart(2, '0')}:${m[4]}` : '';
+  }
+
+  function carriedEvents(day) {
+    const prev = trip.days[trip.days.indexOf(day) - 1];
+    return prev ? prev.events.filter((event) => overnightEnd(event.time)) : [];
+  }
+
+  function renderEventCard(event, carried = false) {
     const pureKanji = event.kanji ? stripRomaji(event.kanji) : '';
     const reading = event.kanji ? extractReading(event.kanji) : '';
     const cat = classifyEvent(event);
@@ -365,7 +379,7 @@
       <summary>
         <div class="card-summary-inner">
           <div class="card-top-bar">
-            <span class="time-pill">${esc(event.time)}</span>
+            <span class="time-pill">${esc(carried ? `Sejak semalam · s/d ${overnightEnd(event.time)}` : event.time)}</span>
             <em class="tl-now-badge" hidden></em>
             <span class="cat-badge is-${cat.kind}"><span aria-hidden="true">${cat.icon}</span> ${esc(event.area)}</span>
           </div>
@@ -499,6 +513,7 @@
 
   function renderTimeline(day) {
     const items = [
+      ...carriedEvents(day).map((event, i) => ({ kind: 'event', at: 0, order: i - 50, event, carried: true })),
       ...day.events.map((event, i) => ({ kind: 'event', at: startMinutes(event.time), order: i, event })),
       ...routesForDay(day).map((route, i) => ({ kind: 'route', at: startMinutes(route.time), order: 100 + i, route })),
     ].sort((a, b) => a.at - b.at || a.order - b.order);
@@ -515,7 +530,7 @@
         const cat = classifyEvent(item.event);
         return `<li class="tl-item tl-event is-${cat.kind}" data-at="${item.at}">
           <div class="tl-rail" aria-hidden="true"><span class="tl-node"></span></div>
-          <div class="tl-body">${renderEventCard(item.event)}</div>
+          <div class="tl-body">${renderEventCard(item.event, item.carried)}</div>
         </li>`;
       }).join('')}
     </ol>
@@ -1209,7 +1224,8 @@
       sos: renderSos,
     };
 
-    main.innerHTML = views[state.view]();
+    main.innerHTML = views[state.view]()
+      + (trip.updated ? `<p class="footnote version-note">Versi data: ${esc(trip.updated)}</p>` : '');
 
     document.querySelectorAll('[data-view]').forEach((btn) => {
       const active = btn.dataset.view === state.view;
@@ -1516,8 +1532,29 @@
     }
   });
 
-  // Mode offline
+  // Mode offline + pemberitahuan kalau ada versi baru yang sudah terunduh
+  let updateTimer;
+  function showUpdateBar() {
+    clearTimeout(updateTimer);
+    updateTimer = setTimeout(() => {
+      if (document.querySelector('.update-bar')) return;
+      const bar = document.createElement('button');
+      bar.type = 'button';
+      bar.className = 'update-bar';
+      bar.textContent = 'Versi baru tersedia · ketuk untuk muat ulang';
+      bar.addEventListener('click', () => location.reload());
+      document.body.append(bar);
+    }, 1500);
+  }
+
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener('message', (event) => {
+      if (event.data?.type === 'app-updated') showUpdateBar();
+    });
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadController) showUpdateBar();
+    });
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('./sw.js').catch(() => {
         /* Offline mode unavailable */

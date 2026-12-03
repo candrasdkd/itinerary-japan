@@ -1,7 +1,7 @@
 // Simpan app untuk dipakai tanpa internet.
 // Strategi: tampilkan versi tersimpan dulu (cepat & jalan offline),
 // lalu ambil versi terbaru di belakang layar untuk dipakai saat dibuka berikutnya.
-const CACHE = 'trip-jepang-2026-v6';
+const CACHE = 'trip-jepang-2026-v7';
 const FILES = [
   './',
   './index.html',
@@ -13,6 +13,20 @@ const FILES = [
   './icon-180.png',
   './icon-512.png',
 ];
+
+// File yang kalau isinya berubah, halaman diberi tahu supaya dimuat ulang.
+const WATCHED = /\.(?:js|css|html)$/;
+
+async function announceIfChanged(previous, fresh) {
+  try {
+    const [before, after] = await Promise.all([previous.text(), fresh.text()]);
+    if (before === after) return;
+    const clients = await self.clients.matchAll({ type: 'window' });
+    clients.forEach((client) => client.postMessage({ type: 'app-updated' }));
+  } catch {
+    /* Abaikan: pemberitahuan versi baru hanya pelengkap */
+  }
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -40,9 +54,19 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.open(CACHE).then(async (cache) => {
       const cached = await cache.match(cacheKey, { ignoreSearch: true });
+      // Salinan untuk dibandingkan dengan versi terbaru (isi `cached` dipakai halaman)
+      const previous = cached && (isPage || WATCHED.test(url.pathname)) ? cached.clone() : null;
       const network = fetch(request)
-        .then((response) => {
-          if (response && response.ok) cache.put(cacheKey, response.clone());
+        .then(async (response) => {
+          if (response && response.ok) {
+            const fresh = previous ? response.clone() : null;
+            try {
+              await cache.put(cacheKey, response.clone());
+              if (previous && fresh) await announceIfChanged(previous, fresh);
+            } catch {
+              /* Gagal menyimpan (mis. memori penuh): tetap pakai jawaban dari jaringan */
+            }
+          }
           return response;
         })
         .catch(() => undefined);
