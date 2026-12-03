@@ -2015,3 +2015,288 @@ a:focus-visible {
 .maps-link:hover {
   border-color: var(--border-strong);
 }
+
+/* ===== Tampilan ringkas: kartu lipat (ketuk untuk detail) ===== */
+.text-btn {
+  flex: 0 0 auto;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--ink-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.text-btn:hover {
+  color: var(--ink);
+}
+
+.fold.event-card,
+.fold.route-card {
+  padding: 0;
+}
+
+.fold > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius);
+}
+
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold > summary::after {
+  content: "";
+  justify-self: center;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid var(--ink-muted);
+  border-bottom: 2px solid var(--ink-muted);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.15s ease;
+}
+
+.fold[open] > summary::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.fold-main {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.fold-title {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.fold-sub {
+  color: var(--ink-muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.fold-flag {
+  display: inline-block;
+  margin-left: 2px;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: var(--amber-soft);
+  color: var(--amber-ink);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.tl-move .fold-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.fold-body {
+  display: grid;
+  gap: 10px;
+  padding: 2px 14px 14px;
+}
+
+.fold-body > * {
+  margin: 0;
+}
+
+.fold-body .event-hours {
+  padding: 0;
+  border: 0;
+}
+
+.fold-body .kanji-trigger {
+  justify-self: start;
+}
+
+.fold-body .route-service {
+  color: var(--ink-muted);
+  font-size: 12px;
+}
+
+.fold-body .route-tip {
+  font-size: 13.5px;
+}
+
+.fold-body .route-tip.is-important {
+  padding: 10px 12px;
+  border: 1px solid var(--amber-border);
+  border-radius: 10px;
+  background: var(--amber-soft);
+}
+
+.fold-body .route-tip.is-important strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Isi kartu rute: urutan penting = stasiun -> tulisan di peron -> peringatan */
+.route-card .fold-body {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.route-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.route-time {
+  flex: 0 0 auto;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.route-train {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+
+.route-train strong {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.route-train span {
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.fold-body .station-line {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+.fold-body .station-kanji {
+  font-size: 18px;
+}
+
+.fold-body .maps-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
+.tl-item {
+  padding-bottom: 8px;
+}
+
+.day-header {
+  align-items: center;
+}
+
+/* Kanji: daftar ringkas, penjelasan lengkap ada di tampilan perbesar */
+.kanji-list {
+  gap: 8px;
+}
+
+.kanji-card {
+  display: grid;
+  gap: 1px;
+  padding: 11px 14px;
+}
+
+.kanji-card:hover {
+  transform: none;
+}
+
+.kanji-word {
+  margin: 0;
+  font-size: 20px;
+}
+
+.kanji-meaning {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.kanji-reading {
+  margin: 0;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.kanji-reading .kanji-tag {
+  margin-left: 4px;
+  font-style: normal;
+}
+
+/* Checklist: satu warna aksen saja */
+.check-when {
+  margin-bottom: 4px;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.check-item {
+  padding: 12px 14px;
+}
+
+.stay-empty .btn-primary {
+  justify-self: start;
+}
+
+.check-title {
+  display: block;
+}
+
+.check-item.is-done .check-detail {
+  display: none;
+}
+
+/* Baris perpindahan (kereta/bus) di Jadwal: biru muda, bukan abu-abu "nonaktif" */
+.tl-move .route-card {
+  background: var(--blue-soft);
+  border-color: color-mix(in srgb, var(--blue-ink) 18%, transparent);
+}
+
+.tl-move .fold-title {
+  color: var(--ink);
+}
+
+.tl-move .fold-sub {
+  color: var(--ink-secondary);
+}
+
+.tl-move .fold > summary::after {
+  border-color: var(--blue-ink);
+}
+
+.tl-move .tl-time strong {
+  color: var(--ink);
+}
+
+.tl-move .tl-body::before {
+  border-color: var(--blue-ink);
+}
+
+.tl-item.tl-move::before {
+  border-left-color: color-mix(in srgb, var(--blue-ink) 45%, transparent);
+}

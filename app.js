@@ -234,21 +234,25 @@
     return { start: start || '', end: end || '' };
   }
 
-  function renderEventCard(event, inTimeline = false) {
+  // Kartu ringkas: yang tampil cuma judul, detail muncul saat diketuk
+  function renderEventCard(event) {
     const pureKanji = event.kanji ? stripRomaji(event.kanji) : '';
-    return `<article class="event-card">
-      <div class="event-meta-top">
-        ${inTimeline ? '' : `<span class="time-badge">${esc(event.time)}</span>`}
-        <span class="area-label">${esc(event.area)}</span>
+    return `<details class="event-card fold">
+      <summary>
+        <span class="fold-main">
+          <strong class="fold-title">${esc(event.title)}</strong>
+          <span class="fold-sub">${esc(event.area)}</span>
+        </span>
+      </summary>
+      <div class="fold-body">
+        <p class="event-details">${esc(event.details)}</p>
+        ${event.hours ? `<p class="event-hours">${esc(event.hours)}</p>` : ''}
+        ${event.kanji ? `<button type="button" class="kanji-trigger" data-zoom-kanji="${esc(pureKanji)}" data-zoom-reading="${esc(event.kanji)}" data-zoom-label="${esc(event.title)}">
+          <span lang="ja">${esc(event.kanji)}</span>
+          <span class="kanji-trigger-icon" aria-hidden="true">⤢</span>
+        </button>` : ''}
       </div>
-      <h3 class="event-title">${esc(event.title)}</h3>
-      ${event.kanji ? `<button type="button" class="kanji-trigger" data-zoom-kanji="${esc(pureKanji)}" data-zoom-reading="${esc(event.kanji)}" data-zoom-label="${esc(event.title)}">
-        <span lang="ja">${esc(event.kanji)}</span>
-        <span class="kanji-trigger-icon" aria-hidden="true">⤢</span>
-      </button>` : ''}
-      <p class="event-details">${esc(event.details)}</p>
-      ${event.hours ? `<div class="event-hours">${esc(event.hours)}</div>` : ''}
-    </article>`;
+    </details>`;
   }
 
   function renderRouteCard(route, showDateTag = false) {
@@ -261,12 +265,21 @@
     const tip = route.tip.replace(/^PENTING:\s*/i, '');
     const kicker = showDateTag ? `${timeSlot.sub || timeSlot.main}${route.time ? ` · ${route.time}` : ''}` : '';
 
-    return `<article class="route-card">
-      <div class="route-top">
-        <span class="route-service"><span class="route-icon" aria-hidden="true">🚆</span>${esc(service.main)}</span>
-        <span class="route-meta">${fmtCurrency(route.fare, route.currency)} · ${esc(route.duration)}</span>
+    return `<details class="route-card fold">
+      <summary>
+        <span class="fold-main">
+          <strong class="fold-title">${esc(route.segment)}</strong>
+          <span class="fold-sub">${kicker ? `${esc(kicker)} · ` : ''}${fmtCurrency(route.fare, route.currency)} · ${esc(route.duration)}${isImportant ? ' <span class="fold-flag">Ada catatan penting</span>' : ''}</span>
+        </span>
+      </summary>
+      <div class="fold-body">
+      <div class="route-head">
+        ${route.time ? `<strong class="route-time">${esc(route.time)}</strong>` : ''}
+        <span class="route-train">
+          <strong>${esc(service.main)}</strong>
+          ${service.sub ? `<span>${esc(service.sub)}</span>` : ''}
+        </span>
       </div>
-      ${kicker ? `<span class="route-segment-label">${esc(kicker)}</span>` : ''}
 
       <div class="station-line">
         <div class="station-col">
@@ -288,12 +301,11 @@
         <span class="kanji-trigger-icon" aria-hidden="true">⤢</span>
       </button>
 
-      ${isImportant
-        ? `<p class="route-tip is-important"><strong>Penting:</strong> ${esc(tip)}</p>`
-        : `<details class="route-tip-toggle"><summary>Tips</summary><p class="route-tip">${esc(tip)}</p></details>`}
+      <p class="route-tip${isImportant ? ' is-important' : ''}">${isImportant ? '<strong>Penting:</strong> ' : ''}${esc(tip)}</p>
 
       <a class="maps-link" href="${esc(transitMapsUrl(route, from.main, to.main))}" target="_blank" rel="noopener noreferrer">Jadwal & peron di Google Maps ↗</a>
-    </article>`;
+      </div>
+    </details>`;
   }
 
   // Petunjuk transit Google Maps (jam kereta berikutnya, nomor peron)
@@ -328,7 +340,7 @@
         const { start, end } = splitTime(item.event.time);
         return `<li class="tl-item tl-event" data-at="${item.at}">
           <div class="tl-time"><strong${/\d/.test(start) ? '' : ' class="is-text"'}>${esc(start)}</strong>${end ? `<span>${esc(end)}</span>` : ''}<em class="tl-now-badge" hidden></em></div>
-          <div class="tl-body">${renderEventCard(item.event, true)}</div>
+          <div class="tl-body">${renderEventCard(item.event)}</div>
         </li>`;
       }).join('')}
     </ol>
@@ -368,6 +380,16 @@
         badge.textContent = isCurrent ? 'Sekarang' : isNext ? 'Berikut' : '';
       }
     });
+    // Buka otomatis agenda yang sedang berjalan (atau yang pertama kalau belum mulai)
+    if (isToday) {
+      const openIdx = Math.max(0, currentIdx);
+      const openKey = `${state.activeDay}:${openIdx}`;
+      if (state.autoOpened !== openKey) {
+        state.autoOpened = openKey;
+        const card = items[openIdx]?.querySelector('details.fold');
+        if (card) card.open = true;
+      }
+    }
     if (isToday && !state.didAutoScroll) {
       state.didAutoScroll = true;
       const target = items[Math.max(0, currentIdx)];
@@ -383,7 +405,16 @@
   function renderStayCard() {
     const s = state.sos;
     const hasStay = Boolean(s.nameJa || s.address || s.name);
-    if (state.sosEditing || !hasStay) {
+    if (!state.sosEditing && !hasStay) {
+      return `<section class="stay-card stay-empty">
+        <div class="sos-form-head">
+          <strong>Kartu penginapan belum diisi</strong>
+          <span>Isi alamat penginapan supaya bisa ditunjukkan ke sopir taksi atau petugas.</span>
+        </div>
+        <button type="button" class="btn-primary" data-sos-edit>Isi sekarang</button>
+      </section>`;
+    }
+    if (state.sosEditing) {
       return `<form class="sos-form" id="sos-form">
         <div class="sos-form-head">
           <strong>Kartu Penginapan & Data Penting</strong>
@@ -398,7 +429,7 @@
           </label>`).join('')}
         <div class="sos-form-actions">
           <button type="submit" class="btn-primary">Simpan</button>
-          ${hasStay ? '<button type="button" class="btn-secondary" data-sos-cancel>Batal</button>' : ''}
+          <button type="button" class="btn-secondary" data-sos-cancel>Batal</button>
         </div>
       </form>`;
     }
@@ -481,9 +512,7 @@
   // Views
   function renderItinerary() {
     const day = trip.days.find(({ id }) => id === state.activeDay) || trip.days[0];
-    const dayRoutes = routesForDay(day);
-    const metaParts = [`${day.events.length} agenda`];
-    if (dayRoutes.length) metaParts.push(`${dayRoutes.length} rute`);
+    state.autoOpened = '';
 
     return `
       <div class="day-strip-wrap">
@@ -500,7 +529,7 @@
 
       <div class="day-header">
         <h2>${esc(day.weekday)}, ${esc(day.label)}</h2>
-        <span>${esc(metaParts.join(' · '))}</span>
+        <button type="button" class="text-btn" data-toggle-all aria-pressed="false">Buka semua</button>
       </div>
 
       ${renderTimeline(day)}
@@ -555,10 +584,10 @@
           <label class="visually-hidden" for="route-search">Cari stasiun atau rute</label>
           <input class="search-input" id="route-search" type="search" autocomplete="off" placeholder="Cari stasiun, kuil, bus, atau kode (misal M22, Nara)..." value="${esc(state.routeQuery)}">
         </div>
-        <div class="filter-strip" role="group" aria-label="Filter rute">
-          <button type="button" class="chip-btn${state.routeFilter === 'all' ? ' is-active' : ''}" data-route-filter="all">Semua (${trip.routes.length})</button>
-          ${daysWithRoutes.map((d) => `<button type="button" class="chip-btn${state.routeFilter === d.id ? ' is-active' : ''}" data-route-filter="${esc(d.id)}">${esc(d.label)}</button>`).join('')}
-          <button type="button" class="chip-btn${state.routeFilter === 'taiwan' ? ' is-active' : ''}" data-route-filter="taiwan">Taiwan</button>
+        <div class="day-strip" role="group" aria-label="Filter rute">
+          <button type="button" class="day-pill${state.routeFilter === 'all' ? ' is-active' : ''}" data-route-filter="all"><span>Semua</span><strong>${trip.routes.length} rute</strong></button>
+          ${daysWithRoutes.map((d) => `<button type="button" class="day-pill${state.routeFilter === d.id ? ' is-active' : ''}" data-route-filter="${esc(d.id)}"><span>${esc(shortWeekday(d.weekday))}</span><strong>${esc(d.label)}</strong></button>`).join('')}
+          <button type="button" class="day-pill${state.routeFilter === 'taiwan' ? ' is-active' : ''}" data-route-filter="taiwan"><span>Transit</span><strong>Taiwan</strong></button>
         </div>
       </div>
       <div id="routes-results"></div>
@@ -590,14 +619,9 @@
     target.innerHTML = results.map((item) => {
       const isTw = item.area.toLocaleLowerCase('id').includes('taiwan');
       return `<button type="button" class="kanji-card" data-zoom-kanji="${esc(item.word)}" data-zoom-reading="${esc(item.reading)} — ${esc(item.meaning)}" data-zoom-label="${esc(item.area)}" data-zoom-note="${esc(item.usage)}">
-        <div class="kanji-card-top">
-          <span class="kanji-tag${isTw ? ' is-tw' : ''}">${esc(item.area)}</span>
-          <span class="kanji-zoom-hint" aria-hidden="true">Perbesar ⤢</span>
-        </div>
-        <div class="kanji-word" lang="ja">${esc(item.word)}</div>
-        <div class="kanji-reading">${esc(item.reading)}</div>
-        <div class="kanji-meaning">${esc(item.meaning)}</div>
-        <p class="kanji-usage">${esc(item.usage)}</p>
+        <span class="kanji-word" lang="${isTw ? 'zh-Hant' : 'ja'}">${esc(item.word)}</span>
+        <span class="kanji-meaning">${esc(item.meaning)}</span>
+        <span class="kanji-reading">${esc(item.reading)}${isTw ? ' <em class="kanji-tag is-tw">Taiwan</em>' : ''}</span>
       </button>`;
     }).join('');
   }
@@ -643,10 +667,7 @@
           return `<label class="check-item${checked ? ' is-done' : ''}">
             <input type="checkbox" data-check-index="${index}"${checked ? ' checked' : ''}>
             <div>
-              <div class="check-top">
-                <span class="check-title">${esc(item.title)}</span>
-                <span class="check-cat">${esc(item.category)}</span>
-              </div>
+              <span class="check-title">${esc(item.title)}</span>
               <span class="check-when">${esc(item.when)}</span>
               <p class="check-detail">${esc(item.detail)}</p>
             </div>
@@ -912,6 +933,17 @@
         label: zoomTrigger.dataset.zoomLabel,
         note: zoomTrigger.dataset.zoomNote,
       });
+      return;
+    }
+
+    const toggleAll = event.target.closest('[data-toggle-all]');
+    if (toggleAll) {
+      const open = toggleAll.getAttribute('aria-pressed') !== 'true';
+      document.querySelectorAll('.timeline details.fold').forEach((d) => {
+        d.open = open;
+      });
+      toggleAll.setAttribute('aria-pressed', String(open));
+      toggleAll.textContent = open ? 'Tutup semua' : 'Buka semua';
       return;
     }
 
