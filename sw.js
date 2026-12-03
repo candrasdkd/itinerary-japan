@@ -1,7 +1,7 @@
 // Simpan app untuk dipakai tanpa internet.
 // Strategi: tampilkan versi tersimpan dulu (cepat & jalan offline),
 // lalu ambil versi terbaru di belakang layar untuk dipakai saat dibuka berikutnya.
-const CACHE = 'trip-jepang-2026-v5';
+const CACHE = 'trip-jepang-2026-v6';
 const FILES = [
   './',
   './index.html',

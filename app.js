@@ -46,15 +46,15 @@
   const initialDay = trip.days.find(({ id }) => id >= localToday()) || trip.days[0];
   const sosKey = 'japan-trip-2026-sos';
   const sosFields = [
-    { key: 'nameJa', label: 'Nama penginapan (huruf Jepang)', placeholder: 'contoh: ホテル〇〇 新今宮', lang: 'ja' },
-    { key: 'name', label: 'Nama penginapan (latin)', placeholder: 'contoh: Hotel XX Shin-Imamiya' },
-    { key: 'address', label: 'Alamat (huruf Jepang, salin dari e-mail booking)', placeholder: '大阪府大阪市浪速区…', lang: 'ja', multiline: true },
-    { key: 'phone', label: 'Telepon penginapan', placeholder: '+81-6-…', type: 'tel' },
-    { key: 'hotelBooking', label: 'Nomor booking penginapan', placeholder: '' },
-    { key: 'flightBooking', label: 'Kode booking EVA Air (PNR)', placeholder: '6 huruf/angka' },
-    { key: 'insurance', label: 'Asuransi: nama & nomor polis', placeholder: '' },
-    { key: 'insurancePhone', label: 'Hotline klaim asuransi', placeholder: '+62-…', type: 'tel' },
-    { key: 'family', label: 'Kontak keluarga di Indonesia', placeholder: 'Nama · +62-…' },
+    { key: 'nameJa', group: 'Penginapan', label: 'Nama penginapan (huruf Jepang)', placeholder: 'contoh: ホテル〇〇 新今宮', lang: 'ja' },
+    { key: 'name', group: 'Penginapan', label: 'Nama penginapan (latin)', placeholder: 'contoh: Hotel XX Shin-Imamiya' },
+    { key: 'address', group: 'Penginapan', label: 'Alamat (huruf Jepang, salin dari e-mail booking)', placeholder: '大阪府大阪市浪速区…', lang: 'ja', multiline: true },
+    { key: 'phone', group: 'Penginapan', label: 'Telepon penginapan', placeholder: '+81-6-…', type: 'tel' },
+    { key: 'hotelBooking', group: 'Penerbangan & Asuransi', label: 'Nomor booking penginapan', placeholder: 'Kode reservasi hotel' },
+    { key: 'flightBooking', group: 'Penerbangan & Asuransi', label: 'Kode booking EVA Air (PNR)', placeholder: '6 huruf/angka' },
+    { key: 'insurance', group: 'Penerbangan & Asuransi', label: 'Asuransi: nama & nomor polis', placeholder: 'Nama asuransi · No. polis' },
+    { key: 'insurancePhone', group: 'Penerbangan & Asuransi', label: 'Hotline klaim asuransi', placeholder: '+62-…', type: 'tel' },
+    { key: 'family', group: 'Kontak Darurat', label: 'Kontak keluarga di Indonesia', placeholder: 'Nama · +62-…' },
   ];
 
   const state = {
@@ -71,6 +71,8 @@
     modalCopyValue: '',
     sos: {},
     sosEditing: false,
+    sosContactFilter: 'all',
+    sosPhraseFilter: 'all',
     prepTab: 'guide',
     didAutoScroll: false,
     itineraryCompact: true,
@@ -565,106 +567,258 @@
     return `tel:${String(raw || '').replace(/[^\d+]/g, '')}`;
   }
 
+  function sosRegionMeta(group) {
+    if (group === 'Jepang') return { code: 'JP', cls: 'is-jp' };
+    if (group === 'Taiwan') return { code: 'TW', cls: 'is-tw' };
+    return { code: 'ID', cls: 'is-id' };
+  }
+
+  function situationIcon(title) {
+    const t = String(title || '').toLowerCase();
+    if (t.includes('gempa')) {
+      return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg>';
+    }
+    if (t.includes('paspor')) {
+      return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/></svg>';
+    }
+    if (t.includes('kereta') || t.includes('barang')) {
+      return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M8 21l2-4M16 21l-2-4"/></svg>';
+    }
+    if (t.includes('sakit') || t.includes('cedera')) {
+      return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>';
+    }
+    return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
+  }
+
   function renderStayCard() {
     const s = state.sos;
-    const hasStay = Boolean(s.nameJa || s.address || s.name);
+    const hasStay = Boolean(s.nameJa || s.address || s.name || s.phone || s.hotelBooking || s.flightBooking || s.insurance || s.insurancePhone || s.family);
+
     if (!state.sosEditing && !hasStay) {
-      return `<section class="stay-card stay-empty">
-        <div class="sos-form-head">
-          <strong>Kartu penginapan belum diisi</strong>
-          <span>Isi alamat penginapan supaya bisa ditunjukkan ke sopir taksi atau petugas.</span>
+      return `<section class="stay-card stay-empty" id="sos-stay">
+        <div class="stay-empty-body">
+          <span class="stay-empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01M9 13h.01M9 17h.01"/></svg>
+          </span>
+          <div class="sos-form-head">
+            <strong>Kartu Penginapan &amp; Data Penting</strong>
+            <span>Simpan alamat Jepang penginapan, PNR EVA Air, polis asuransi, dan kontak keluarga — cukup 1 ketuk untuk ditunjukkan ke sopir taksi atau petugas.</span>
+          </div>
         </div>
-        <button type="button" class="btn-primary" data-sos-edit>Isi sekarang</button>
+        <button type="button" class="btn-primary stay-empty-cta" data-sos-edit>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          Isi kartu sekarang
+        </button>
       </section>`;
     }
+
     if (state.sosEditing) {
+      const formGroups = [...new Set(sosFields.map((f) => f.group))];
       return `<form class="sos-form" id="sos-form">
-        <div class="sos-form-head">
-          <strong>Kartu Penginapan & Data Penting</strong>
-          <span>Tersimpan di HP ini saja</span>
+        <div class="sos-form-top">
+          <div class="sos-form-head">
+            <strong>Kartu Penginapan &amp; Data Penting</strong>
+            <span>Tersimpan offline di HP ini saja, tidak dikirim ke server mana pun.</span>
+          </div>
         </div>
-        ${sosFields.map((f) => `
-          <label class="sos-field">
-            <span>${esc(f.label)}</span>
-            ${f.multiline
-              ? `<textarea name="${f.key}" rows="2" placeholder="${esc(f.placeholder)}"${f.lang ? ` lang="${f.lang}"` : ''}>${esc(s[f.key] || '')}</textarea>`
-              : `<input name="${f.key}" type="${f.type || 'text'}" placeholder="${esc(f.placeholder)}" value="${esc(s[f.key] || '')}"${f.lang ? ` lang="${f.lang}"` : ''} autocomplete="off">`}
-          </label>`).join('')}
+        ${formGroups.map((group) => `
+          <fieldset class="sos-fieldset">
+            <legend>${esc(group)}</legend>
+            ${sosFields.filter((f) => f.group === group).map((f) => `
+              <label class="sos-field">
+                <span>${esc(f.label)}</span>
+                ${f.multiline
+                  ? `<textarea name="${f.key}" rows="2" placeholder="${esc(f.placeholder)}"${f.lang ? ` lang="${f.lang}"` : ''}>${esc(s[f.key] || '')}</textarea>`
+                  : `<input name="${f.key}" type="${f.type || 'text'}" placeholder="${esc(f.placeholder)}" value="${esc(s[f.key] || '')}"${f.lang ? ` lang="${f.lang}"` : ''} autocomplete="off">`}
+              </label>`).join('')}
+          </fieldset>`).join('')}
         <div class="sos-form-actions">
-          <button type="submit" class="btn-primary">Simpan</button>
+          <button type="submit" class="btn-primary">Simpan data</button>
           <button type="button" class="btn-secondary" data-sos-cancel>Batal</button>
         </div>
       </form>`;
     }
 
     const showText = [s.nameJa || s.name, s.address].filter(Boolean).join('\n');
+    const hasAddressCard = Boolean(showText);
     const rows = [
-      ['Telepon', s.phone, true],
-      ['Booking penginapan', s.hotelBooking],
-      ['Booking EVA Air', s.flightBooking],
-      ['Asuransi', s.insurance],
-      ['Klaim asuransi', s.insurancePhone, true],
-      ['Keluarga', s.family],
-    ].filter(([, v]) => v);
+      { label: 'Telepon', value: s.phone, type: 'tel' },
+      { label: 'Booking penginapan', value: s.hotelBooking, type: 'copy' },
+      { label: 'Booking EVA Air', value: s.flightBooking, type: 'copy' },
+      { label: 'Asuransi', value: s.insurance, type: 'copy' },
+      { label: 'Klaim asuransi', value: s.insurancePhone, type: 'tel' },
+      { label: 'Keluarga', value: s.family, type: 'text' },
+    ].filter((r) => r.value);
 
-    return `<section class="stay-card">
-      <span class="stay-kicker">Tunjukkan ke sopir taksi / petugas</span>
-      <button type="button" class="stay-main" data-zoom-kanji="${esc(showText)}" data-zoom-reading="${esc(s.name || '')}" data-zoom-label="Tolong antar saya ke sini" data-zoom-note="ここに行きたいです。(Koko ni ikitai desu — Saya mau ke sini)">
-        ${s.nameJa ? `<strong lang="ja">${esc(s.nameJa)}</strong>` : ''}
-        ${s.name ? `<span class="stay-latin">${esc(s.name)}</span>` : ''}
-        ${s.address ? `<span class="stay-address" lang="ja">${esc(s.address)}</span>` : ''}
-        <span class="stay-zoom">Ketuk untuk perbesar ⤢</span>
-      </button>
-      ${rows.length ? `<dl class="stay-rows">${rows.map(([k, v, isTel]) => `
-        <div><dt>${esc(k)}</dt><dd>${isTel ? `<a href="${telHref(v)}">${esc(v)}</a>` : esc(v)}</dd></div>`).join('')}
+    return `<section class="stay-card is-filled" id="sos-stay">
+      <div class="stay-card-header">
+        <div class="stay-header-left">
+          <span class="stay-badge">Kartu Taksi &amp; Data</span>
+          <span class="stay-kicker">Tunjukkan ke sopir / petugas</span>
+        </div>
+        <button type="button" class="stay-edit-chip" data-sos-edit>Ubah</button>
+      </div>
+      ${hasAddressCard ? `
+        <button type="button" class="stay-main" data-zoom-kanji="${esc(showText)}" data-zoom-reading="${esc(s.name || '')}" data-zoom-label="Tolong antar saya ke sini" data-zoom-note="ここに行きたいです。(Koko ni ikitai desu — Saya mau ke sini)">
+          <span class="stay-main-content">
+            ${s.nameJa ? `<strong lang="ja">${esc(s.nameJa)}</strong>` : ''}
+            ${s.name ? `<span class="stay-latin">${esc(s.name)}</span>` : ''}
+            ${s.address ? `<span class="stay-address" lang="ja">${esc(s.address)}</span>` : ''}
+          </span>
+          <span class="stay-zoom-pill">Perbesar ⤢</span>
+        </button>` : ''}
+      ${rows.length ? `<dl class="stay-rows">${rows.map((r) => `
+        <div class="stay-row">
+          <dt>${esc(r.label)}</dt>
+          <dd>${r.type === 'tel'
+            ? `<a class="stay-tel-link" href="${telHref(r.value)}">${esc(r.value)}</a>`
+            : r.type === 'copy'
+              ? `<button type="button" class="stay-copy-btn" data-copy-text="${esc(r.value)}" title="Salin">${esc(r.value)} <span class="stay-copy-icon" aria-hidden="true">Salin</span></button>`
+              : esc(r.value)}</dd>
+        </div>`).join('')}
       </dl>` : ''}
-      <button type="button" class="btn-secondary stay-edit" data-sos-edit>Ubah data</button>
     </section>`;
   }
 
-  function renderSos() {
-    const groups = [...new Set((trip.emergency || []).map((e) => e.group))];
-    const offlineReady = Boolean(navigator.serviceWorker?.controller);
-    return `
-      <div class="sos-hero">
-        <h2>Darurat & Bantuan</h2>
-        <p>Polisi <a href="tel:110">110</a> · Ambulans <a href="tel:119">119</a> — berlaku di Jepang & Taiwan, gratis.</p>
-      </div>
+  function renderSosContactsList() {
+    const allContacts = trip.emergency || [];
+    const groups = [...new Set(allContacts.map((e) => e.group))]
+      .filter((g) => state.sosContactFilter === 'all' || g === state.sosContactFilter);
 
-      ${renderStayCard()}
-
-      <h3 class="section-title">Nomor penting</h3>
-      ${groups.map((g) => `
+    return groups.map((g) => {
+      const meta = sosRegionMeta(g);
+      const items = allContacts.filter((e) => e.group === g);
+      return `
         <div class="contact-group">
-          <span class="contact-group-title">${esc(g)}</span>
-          ${(trip.emergency || []).filter((e) => e.group === g).map((e) => `
+          <div class="contact-group-head">
+            <span class="sos-region-pill ${meta.cls}">${meta.code}</span>
+            <span class="contact-group-title">${esc(g)}</span>
+            <span class="contact-group-count">${items.length} nomor</span>
+          </div>
+          ${items.map((e) => `
             <a class="contact-row" href="${telHref(e.tel || e.number)}">
               <span class="contact-text">
                 <strong>${esc(e.label)}</strong>
                 <span>${esc(e.note)}</span>
               </span>
-              <span class="contact-number">${esc(e.number)}</span>
+              <span class="contact-number">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                ${esc(e.number)}
+              </span>
             </a>`).join('')}
-        </div>`).join('')}
+        </div>`;
+    }).join('');
+  }
 
-      <h3 class="section-title">Frasa darurat <span>ketuk untuk perbesar & tunjukkan</span></h3>
-      <div class="phrase-list">
-        ${(trip.phrases || []).map((p) => `
-          <button type="button" class="phrase-card" data-zoom-kanji="${esc(p.text)}" data-zoom-reading="${esc(p.reading)}" data-zoom-label="${esc(p.meaning)}">
-            <span class="phrase-meaning">${esc(p.meaning)}${p.area === 'Taiwan' ? ' <em>Taiwan</em>' : ''}</span>
-            <strong lang="${esc(p.lang)}">${esc(p.text)}</strong>
-            <span class="phrase-reading">${esc(p.reading)}</span>
-          </button>`).join('')}
-      </div>
+  function renderSosPhrasesList() {
+    const phrases = (trip.phrases || []).filter((p) => (
+      state.sosPhraseFilter === 'all' || p.area === state.sosPhraseFilter
+    ));
 
-      <h3 class="section-title">Kalau terjadi…</h3>
-      <div class="stack">
-        ${(trip.situations || []).map((s) => `
-          <details class="situation">
-            <summary>${esc(s.title)}</summary>
-            <ol>${s.steps.map((step) => `<li>${esc(step)}</li>`).join('')}</ol>
-          </details>`).join('')}
-      </div>
+    return phrases.map((p) => {
+      const isTw = p.area === 'Taiwan';
+      return `
+        <button type="button" class="phrase-card" data-zoom-kanji="${esc(p.text)}" data-zoom-reading="${esc(p.reading)}" data-zoom-label="${esc(p.meaning)}">
+          <span class="phrase-top">
+            <span class="phrase-area ${isTw ? 'is-tw' : 'is-jp'}">${isTw ? 'TW' : 'JP'}</span>
+            <span class="phrase-meaning">${esc(p.meaning)}</span>
+            <span class="phrase-expand" aria-hidden="true">⤢</span>
+          </span>
+          <strong lang="${esc(p.lang)}">${esc(p.text)}</strong>
+          <span class="phrase-reading">${esc(p.reading)}</span>
+        </button>`;
+    }).join('');
+  }
+
+  function renderSos() {
+    const contactGroups = [...new Set((trip.emergency || []).map((e) => e.group))];
+    const phraseAreas = [...new Set((trip.phrases || []).map((p) => p.area))];
+    const offlineReady = Boolean(navigator.serviceWorker?.controller);
+
+    return `
+      <section class="sos-hero" aria-label="Panggilan darurat cepat">
+        <div class="sos-hero-top">
+          <div class="sos-hero-title">
+            <h2>Darurat &amp; Bantuan</h2>
+            <p>Berlaku di Jepang &amp; Taiwan · Gratis 24 jam</p>
+          </div>
+          <span class="sos-offline-pill ${offlineReady ? 'is-ready' : ''}">
+            <span class="sos-offline-dot" aria-hidden="true"></span>
+            ${offlineReady ? 'Siap offline' : 'Mode online'}
+          </span>
+        </div>
+        <div class="sos-quick-dial">
+          <a class="sos-dial-btn is-police" href="tel:110">
+            <span class="sos-dial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <span class="sos-dial-info">
+              <span class="sos-dial-num">110</span>
+              <span class="sos-dial-label">Polisi</span>
+            </span>
+            <span class="sos-dial-cta">Hubungi ↗</span>
+          </a>
+          <a class="sos-dial-btn is-medical" href="tel:119">
+            <span class="sos-dial-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>
+            </span>
+            <span class="sos-dial-info">
+              <span class="sos-dial-num">119</span>
+              <span class="sos-dial-label">Ambulans &amp; Damkar</span>
+            </span>
+            <span class="sos-dial-cta">Hubungi ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <nav class="sos-jump-bar" aria-label="Lompat ke bagian SOS">
+        <button type="button" class="sos-jump-chip" data-sos-jump="sos-stay">Penginapan</button>
+        <button type="button" class="sos-jump-chip" data-sos-jump="sos-contacts">Nomor</button>
+        <button type="button" class="sos-jump-chip" data-sos-jump="sos-phrases">Frasa</button>
+        <button type="button" class="sos-jump-chip" data-sos-jump="sos-situations">Situasi</button>
+      </nav>
+
+      ${renderStayCard()}
+
+      <section class="sos-section" id="sos-contacts">
+        <div class="sos-section-head">
+          <h3 class="section-title">Nomor penting</h3>
+          <div class="sos-filter-row" role="group" aria-label="Filter negara nomor penting">
+            <button type="button" class="sos-filter-pill ${state.sosContactFilter === 'all' ? 'is-active' : ''}" data-sos-contact-filter="all">Semua</button>
+            ${contactGroups.map((g) => `
+              <button type="button" class="sos-filter-pill ${state.sosContactFilter === g ? 'is-active' : ''}" data-sos-contact-filter="${esc(g)}">${esc(g)}</button>`).join('')}
+          </div>
+        </div>
+        <div id="sos-contacts-list">${renderSosContactsList()}</div>
+      </section>
+
+      <section class="sos-section" id="sos-phrases">
+        <div class="sos-section-head">
+          <h3 class="section-title">Frasa darurat <span>ketuk untuk perbesar</span></h3>
+          <div class="sos-filter-row" role="group" aria-label="Filter bahasa frasa darurat">
+            <button type="button" class="sos-filter-pill ${state.sosPhraseFilter === 'all' ? 'is-active' : ''}" data-sos-phrase-filter="all">Semua</button>
+            ${phraseAreas.map((area) => `
+              <button type="button" class="sos-filter-pill ${state.sosPhraseFilter === area ? 'is-active' : ''}" data-sos-phrase-filter="${esc(area)}">${esc(area)}</button>`).join('')}
+          </div>
+        </div>
+        <div class="phrase-list" id="sos-phrases-list">${renderSosPhrasesList()}</div>
+      </section>
+
+      <section class="sos-section" id="sos-situations">
+        <h3 class="section-title">Kalau terjadi… <span>ketuk untuk langkah cepat</span></h3>
+        <div class="stack">
+          ${(trip.situations || []).map((s) => `
+            <details class="situation">
+              <summary>
+                <span class="situation-icon">${situationIcon(s.title)}</span>
+                <span class="situation-title">${esc(s.title)}</span>
+                <span class="situation-count">${s.steps.length} langkah</span>
+              </summary>
+              <ol class="situation-steps">${s.steps.map((step, i) => `
+                <li><span class="situation-step-num">${i + 1}</span><span>${esc(step)}</span></li>`).join('')}</ol>
+            </details>`).join('')}
+        </div>
+      </section>
 
       <p class="footnote offline-note">${offlineReady
         ? '✓ App ini sudah tersimpan dan bisa dibuka tanpa internet.'
@@ -1201,6 +1355,41 @@
     if (event.target.closest('[data-sos-cancel]')) {
       state.sosEditing = false;
       render();
+      return;
+    }
+
+    const copyBtn = event.target.closest('[data-copy-text]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copyText);
+      return;
+    }
+
+    const sosJumpBtn = event.target.closest('[data-sos-jump]');
+    if (sosJumpBtn) {
+      const target = document.getElementById(sosJumpBtn.dataset.sosJump);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+
+    const sosContactFilterBtn = event.target.closest('[data-sos-contact-filter]');
+    if (sosContactFilterBtn) {
+      state.sosContactFilter = sosContactFilterBtn.dataset.sosContactFilter;
+      document.querySelectorAll('[data-sos-contact-filter]').forEach((b) => {
+        b.classList.toggle('is-active', b.dataset.sosContactFilter === state.sosContactFilter);
+      });
+      const listEl = document.getElementById('sos-contacts-list');
+      if (listEl) listEl.innerHTML = renderSosContactsList();
+      return;
+    }
+
+    const sosPhraseFilterBtn = event.target.closest('[data-sos-phrase-filter]');
+    if (sosPhraseFilterBtn) {
+      state.sosPhraseFilter = sosPhraseFilterBtn.dataset.sosPhraseFilter;
+      document.querySelectorAll('[data-sos-phrase-filter]').forEach((b) => {
+        b.classList.toggle('is-active', b.dataset.sosPhraseFilter === state.sosPhraseFilter);
+      });
+      const listEl = document.getElementById('sos-phrases-list');
+      if (listEl) listEl.innerHTML = renderSosPhrasesList();
       return;
     }
 
