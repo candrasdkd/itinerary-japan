@@ -1,7 +1,7 @@
 window.TRIP_DATA = {
   "title": "Perjalanan Jepang 2026",
   "period": "4–12 Desember 2026",
-  "updated": "3 Des 2026 (rev 7)",
+  "updated": "3 Des 2026 (rev 8)",
   "base": "Shin-Imamiya, Osaka",
   "baseKanji": "新今宮",
   "source": "Itinerary_Jepang_Taiwan_Kanji_Guide_2026.xlsx",
@@ -101,6 +101,7 @@ window.TRIP_DATA = {
       "backup": [
         "Nankai terganggu: pakai JR 関空快速 (Kansai Airport Rapid Service) dari Stasiun JR Kansai Airport — juga berhenti di Shin-Imamiya, cukup tap ICOCA.",
         "Imigrasi lama atau terlalu capek: lewati Kobe hari ini, cukup jalan santai ke Shinsekai (5–10 mnt dari penginapan) dan tidur lebih awal.",
+        "Hujan di Kobe: jalan di arcade beratap Sannomiya Center-gai yang tersambung ke Motomachi shopping street, lalu ke mal umie di Harborland. Lampu pelabuhan tetap bisa dinikmati dari dalam/teras mal.",
         "Pulang dari Kobe: cek kereta terakhir di Google Maps sebelum jam 21:00."
       ]
     },
@@ -121,7 +122,8 @@ window.TRIP_DATA = {
       ],
       "backup": [
         "Kyoto terlalu ramai: pilih 1–2 spot utama dari guide, sisanya opsional.",
-        "Hujan: bawa payung lipat dan pakai sepatu anti-licin; jalan batu di kuil licin saat basah.",
+        "Hujan: Kyoto justru lebih sepi dan taman lumut makin cantik. Pakai sepatu anti-licin; jalan batu di kuil licin saat basah.",
+        "Hujan deras: ganti spot terbuka dengan yang beratap/indoor — Pasar Nishiki & arcade Teramachi/Shinkyogoku (beratap), Sanjusangendo (1.001 patung, dalam ruangan), dan gedung Stasiun Kyoto. Di Fushimi Inari cukup sampai bagian bawah; tangga atas licin.",
         "Pulang: cek kereta terakhir ke Osaka sebelum jam 21:00 (Stasiun Kyoto → JR ke Osaka → Loop Line ke Shin-Imamiya)."
       ]
     },
@@ -166,7 +168,7 @@ window.TRIP_DATA = {
       ],
       "backup": [
         "JR Yamatoji terganggu: dari Stasiun Kintetsu-Nara naik Kintetsu Nara Line ke Osaka-Namba, lalu Midosuji Line 2 stasiun ke Dobutsuen-mae.",
-        "Hujan: prioritaskan Todai-ji (dalam ruangan), persingkat Nara Park & Kasuga Taisha.",
+        "Hujan: prioritaskan Todai-ji (dalam ruangan), persingkat Nara Park & Kasuga Taisha. Sesudahnya jalan di arcade beratap Higashimuki depan Stasiun Kintetsu-Nara. Nara National Museum tutup hari Senin.",
         "Rusa bisa menggigit atau menyeruduk kalau tahu kamu bawa biskuit. Setelah biskuit habis, tunjukkan tangan kosong dan jangan simpan biskuit di tas."
       ]
     },
@@ -232,7 +234,8 @@ window.TRIP_DATA = {
       "backup": [
         "Ketinggalan bus terakhir dari Katsuo-ji (17:05): minta tolong petugas kantor kuil (寺務所) memanggilkan taksi ke Stasiun Minoh-kayano. Mahal, tapi aman.",
         "Saldo ICOCA kurang untuk bus: beli tiket khusus (専用乗車券) pakai kartu kredit ke petugas di halte 8 Minoh-kayano; di Katsuo-ji tiket dijual di toko suvenir kuil (tunai/kartu).",
-        "Hujan deras / kabut tebal: jalan pegunungan licin. Ganti hari ini jadi area Umeda saja (Grand Front Osaka, Umeda Sky Building).",
+        "Ramalan 9 Des hujan tapi 8 atau 10 Des lebih kering: tukar harinya. 8–10 Des semuanya hari kerja, jadi jadwal bus Katsuo-ji sama. Gerimis tipis masih oke — kuil berkabut malah cantik difoto.",
+        "Hujan deras / kabut tebal: jalan pegunungan licin. Ganti hari ini jadi area Umeda saja (Grand Front Osaka, Umeda Sky Building). Pindah antar gedung lewat mal bawah tanah Whity Umeda supaya tidak kena hujan.",
         "Midosuji Line terganggu: dari Osaka/Umeda bisa naik JR Osaka Loop Line ke Shin-Imamiya."
       ]
     },
@@ -317,6 +320,7 @@ window.TRIP_DATA = {
         "Nankai terganggu: dari Stasiun JR Shin-Imamiya naik JR 関空快速 (Kansai Airport Rapid). Kereta ini dipisah di Hineno — naik gerbong yang bertuliskan 関西空港.",
         "Tag bagasi di KIX ternyata hanya sampai Taipei (TPE): ambil koper di Taoyuan, titipkan di 行李寄存 T2 (aula kedatangan lantai 1, buka 24 jam), dan check-in ulang besok pagi.",
         "Penerbangan delay: kurangi agenda Taiwan; outlet & pasar malam bisa diganti makan di food court bandara T2.",
+        "Hujan deras di Zhongli: pasar malam terbuka dan becek. Lebih lama di Gloria Outlets (lorong & toko beratap), lalu makan malam di food court bandara T2.",
         "Ketinggalan MRT terakhir dari Laojie River: naik taksi ke Bandara T2 dan tunjukkan frasa 請帶我去桃園機場第二航廈 di tab SOS."
       ]
     },
@@ -1011,6 +1015,12 @@ window.TRIP_DATA = {
       "title": "All Indonesia — Deklarasi Kedatangan di CGK (per orang)",
       "when": "9–12 Des (maks 3 hari sebelum tiba)",
       "detail": "Wajib untuk WNI juga: isi di allindonesia.imigrasi.go.id atau aplikasi All Indonesia (gratis), menggantikan e-CD bea cukai & SATUSEHAT Health Pass. Paling enak diisi saat bermalam di Taoyuan 11 Des, lalu screenshot QR-nya untuk ditunjukkan di CGK. Kalau beli HP di luar negeri, daftarkan IMEI ke Bea Cukai saat tiba."
+    },
+    {
+      "category": "Perlengkapan",
+      "title": "Siap Hujan: Kaus Kaki Cadangan, Sepatu Anti Air & Ziplock",
+      "when": "Saat packing",
+      "detail": "Suhu Osaka ±3–12°C, jadi basah = cepat kedinginan. Bawa kaus kaki cadangan di tas harian, sepatu yang tidak tembus air, dan ziplock untuk paspor & HP. Payung tidak perlu dibawa dari rumah: payung bening ±¥500 dan kairo (penghangat tangan) dijual di semua konbini. Panduan lengkap ada di \"Kalau Hujan\" (tab Siap → Panduan)."
     }
   ],
   "emergency": [
@@ -1410,6 +1420,49 @@ window.TRIP_DATA = {
         }
       ],
       "warning": "Sisakan waktu ekstra di KIX. Naik Nankai 06:52 dari Shin-Imamiya (paling lambat 07:12) supaya tiba ±3 jam sebelum terbang 10:55."
+    },
+    {
+      "id": "rain",
+      "title": "Kalau Hujan",
+      "tag": "Jepang",
+      "when": "Cek tiap malam selama di Jepang",
+      "summary": "Desember termasuk bulan paling kering di Osaka; hujannya biasanya gerimis atau ringan, jarang seharian. Jangan pindah kota — cukup tukar urutan hari dan pilih tempat beratap. Plan B hujan per hari ada di tab Jadwal.",
+      "sections": [
+        {
+          "heading": "Cek ramalan (tiap malam)",
+          "steps": [
+            "Buka tenki.jp atau Yahoo!天気 untuk ramalan besok per jam.",
+            "Lihat persentase peluang hujan (降水確率), bukan ikonnya. Di bawah 30%: jalan seperti biasa. 60% ke atas: siapkan Plan B hari itu.",
+            "Saat di jalan, buka radar hujan (雨雲レーダー) di app yang sama: kelihatan hujan datang atau reda dalam 1 jam ke depan, jadi bisa pindah tempat saat reda."
+          ]
+        },
+        {
+          "heading": "Tukar hari",
+          "steps": [
+            "Katsuo-ji (9 Des) paling rawan hujan karena di pegunungan. Taruh di hari paling kering antara 8, 9, dan 10 Des — semuanya hari kerja, jadi jadwal bus sama.",
+            "Namba (10 Des) hampir semuanya beratap, jadi paling gampang dipindah ke hari hujan. Tetap sisakan malam 10 Des untuk packing.",
+            "Kyoto (6 Des) dan Nara (7 Des) juga bisa ditukar kalau salah satunya lebih kering."
+          ]
+        },
+        {
+          "heading": "Tempat indoor cadangan di Osaka",
+          "steps": [
+            "Kaiyukan (海遊館) — akuarium raksasa, semua di dalam ruangan. Midosuji Line ke Hommachi, lalu Chuo Line ke Osakako.",
+            "Umeda Sky Building + mal bawah tanah Whity Umeda — bisa jalan berjam-jam tanpa kena hujan.",
+            "Den Den Town Nipponbashi (日本橋) — toko anime & elektronik, dekat dari penginapan.",
+            "Abeno Harukas — observatorium & mal, 1 stasiun JR dari Shin-Imamiya (Tennoji)."
+          ]
+        },
+        {
+          "heading": "Perlengkapan",
+          "steps": [
+            "Payung bening ±¥500 di konbini. Di pintu masuk toko biasanya ada plastik pembungkus payung basah atau rak payung.",
+            "Kaus kaki cadangan & sepatu anti air — kaki basah di suhu 3–12°C bikin cepat drop.",
+            "Ziplock untuk paspor & HP, plus kairo (penghangat tangan) dari konbini."
+          ]
+        }
+      ],
+      "warning": "Kalau ada 大雨警報 (peringatan hujan lebat) atau 暴風警報 (peringatan badai) di aplikasi Safety tips, batalkan agenda luar ruangan — terutama Katsuo-ji — dan tetap di area kota."
     }
   ]
 };
